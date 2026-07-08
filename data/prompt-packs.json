@@ -1,0 +1,844 @@
+{
+  "source": "https://glunty.com",
+  "count": 14,
+  "packs": [
+    {
+      "title": "Study and homework help prompts",
+      "description": "Free copy-paste AI prompts that turn ChatGPT, Claude, or Gemini into a patient study partner: explain, quiz, summarize, and plan work you write yourself.",
+      "url": "https://glunty.com/ai-prompts/study-helper",
+      "groups": [
+        {
+          "name": "Understand a tough concept",
+          "prompts": [
+            {
+              "title": "Explain it simply",
+              "text": "Explain [concept] to me like I am 15 years old. Use one simple analogy and one everyday example. Then ask me a question to check I understood.",
+              "why": "The analogy plus a check question makes an idea stick far better than a plain definition."
+            },
+            {
+              "title": "Compare two things",
+              "text": "What is the difference between [thing A] and [thing B]? Give me a short table of the key differences with one example of each.",
+              "why": "Contrasts are how the brain remembers. A table makes them scannable."
+            },
+            {
+              "title": "Go deeper, step by step",
+              "text": "Teach me [topic] step by step, starting from the basics. After each step, pause and ask if I am ready to continue.",
+              "why": "Pacing stops the AI from dumping everything at once."
+            }
+          ]
+        },
+        {
+          "name": "Quiz and practice",
+          "prompts": [
+            {
+              "title": "Quiz me one at a time",
+              "text": "Act as a patient tutor. Quiz me on [topic] with 8 questions, one at a time. Wait for my answer, tell me if I am right, explain briefly, then continue.",
+              "why": "One question at a time turns a quiz into real practice instead of a list you skim."
+            },
+            {
+              "title": "Practice problems",
+              "text": "Give me 5 practice problems on [topic] at a [beginner or intermediate or hard] level. Do not show the answers. Wait until I try, then check my work.",
+              "why": "Withholding the answers forces the useful part: attempting it yourself."
+            },
+            {
+              "title": "Make flashcards",
+              "text": "Make 10 flashcards for [topic] as a two-column list of question and answer that I can study from.",
+              "why": "Flashcards you can paste into any study app, generated in seconds."
+            }
+          ]
+        },
+        {
+          "name": "Turn notes into study material",
+          "prompts": [
+            {
+              "title": "Study guide from my notes",
+              "text": "Here are my notes: [paste]. Turn them into a clean study guide with headings, bullet points, and a short summary at the top. Do not add facts that are not in my notes.",
+              "why": "The no-new-facts rule keeps it honest to what you actually need to learn."
+            },
+            {
+              "title": "Summarize a reading",
+              "text": "Summarize this in 5 bullet points a student could revise from, then list 3 terms I should be able to define: [paste text].",
+              "why": "Bullets to revise from plus key terms is exactly what a study session needs."
+            }
+          ]
+        },
+        {
+          "name": "Plan work you will do yourself",
+          "prompts": [
+            {
+              "title": "Essay outline (you write it)",
+              "text": "Help me plan an essay on [topic]. Suggest a thesis I can argue, 3 supporting points, and what evidence each would need. I will write the essay myself.",
+              "why": "An outline is a legitimate study aid. Writing it yourself is the point."
+            },
+            {
+              "title": "Check my reasoning",
+              "text": "Here is a problem and my attempt: [paste]. Do not give me the answer. Point out the first place my reasoning goes wrong and ask a question that helps me fix it.",
+              "why": "Finding your own mistake teaches more than being handed the fix."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Better prompting basics",
+      "description": "The simple prompting framework novices miss, as copy-paste templates. Get clearer, more reliable answers from ChatGPT, Claude, and Gemini. Free.",
+      "url": "https://glunty.com/ai-prompts/prompting-basics",
+      "groups": [
+        {
+          "name": "The Role-Task-Format framework",
+          "prompts": [
+            {
+              "title": "The template most prompts are missing",
+              "text": "You are a [role, for example a senior copywriter]. Your task is to [what you want]. Format the answer as [a bullet list, a table, or a 200-word email]. Here is the context: [paste].",
+              "why": "Role sets the expertise, Task sets the goal, Format controls the output. Weak prompts almost always skip Format."
+            },
+            {
+              "title": "Add guardrails",
+              "text": "Keep it under [X] words. Avoid [jargon or hype]. If anything is unclear, ask me a question before you answer.",
+              "why": "Limits and a permission to ask cut down on confident wrong guesses."
+            }
+          ]
+        },
+        {
+          "name": "Improve any prompt",
+          "prompts": [
+            {
+              "title": "Let the AI fix your prompt",
+              "text": "Improve this prompt so an AI gives a better answer. First point out what was vague, then give me the rewritten prompt: [paste your prompt].",
+              "why": "The AI is often the best editor of the prompt you are about to send it."
+            },
+            {
+              "title": "Make it plan before answering",
+              "text": "Before you answer, outline how you will approach this in 3 steps and ask me anything you need. Then wait for my go-ahead.",
+              "why": "Planning first catches misunderstandings before a long, wrong answer."
+            }
+          ]
+        },
+        {
+          "name": "Get more reliable answers",
+          "prompts": [
+            {
+              "title": "Reduce made-up facts",
+              "text": "Answer only from the text I paste below. If the answer is not in the text, say you do not know. Do not guess: [paste].",
+              "why": "Grounding the answer in your text is the simplest guard against invented facts."
+            },
+            {
+              "title": "Show the working",
+              "text": "Solve this and show your reasoning step by step, then give the final answer on its own line: [problem].",
+              "why": "Visible reasoning lets you catch a wrong step instead of trusting a black box."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Writing and email prompts",
+      "description": "Copy-paste AI prompts for clearer emails, better tone, and faster drafts. They rewrite and sharpen your writing without inventing facts. Free, for any AI tool.",
+      "url": "https://glunty.com/ai-prompts/writing-email",
+      "groups": [
+        {
+          "name": "Email",
+          "prompts": [
+            {
+              "title": "Rewrite in a tone",
+              "text": "Rewrite this email to sound [friendly, professional, or firm but polite]. Keep all the facts the same and keep it short: [paste].",
+              "why": "Tone is the thing people most want changed, and the easiest to get wrong by hand."
+            },
+            {
+              "title": "Draft a reply",
+              "text": "Write a reply to this email. My goal is to [say yes, decline politely, or ask for more time]. Use a [warm or neutral] tone: [paste].",
+              "why": "Stating your goal up front keeps the draft on message."
+            },
+            {
+              "title": "Polite follow-up",
+              "text": "Write a short, polite follow-up to this email that I have not heard back on. No guilt-tripping: [paste].",
+              "why": "The hardest email to write yourself, handled in one line."
+            }
+          ]
+        },
+        {
+          "name": "Clarity and editing",
+          "prompts": [
+            {
+              "title": "Make it clearer",
+              "text": "Make this clearer and shorter without changing the meaning. Then list what you changed and why: [paste].",
+              "why": "The change list teaches you to write tighter next time."
+            },
+            {
+              "title": "Catch a bad tone",
+              "text": "Does this sound rude or unclear? Rewrite it to be polite and direct, and tell me which parts could be misread: [paste].",
+              "why": "A second read for tone before you hit send."
+            }
+          ]
+        },
+        {
+          "name": "Drafts and structure",
+          "prompts": [
+            {
+              "title": "Outline first",
+              "text": "I need to write [document]. Give me an outline with headings and one line per section. I will fill it in.",
+              "why": "An outline beats a blank page, and you keep control of the content."
+            },
+            {
+              "title": "Bullets into prose",
+              "text": "Turn these bullet points into a smooth paragraph in a [neutral or friendly] tone, without adding new claims: [paste].",
+              "why": "The no-new-claims rule keeps the AI from padding your facts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Small business and marketing prompts",
+      "description": "Free copy-paste AI prompts for social captions, product descriptions, ad copy, and customer replies. Keep your voice, save the time. Any AI tool.",
+      "url": "https://glunty.com/ai-prompts/small-business",
+      "groups": [
+        {
+          "name": "Social media",
+          "prompts": [
+            {
+              "title": "Captions for a post",
+              "text": "Write 3 short captions for a [Instagram or Facebook] post about [what the post shows]. Friendly tone, one to two lines each, with 3 relevant hashtags.",
+              "why": "Three options means you pick, instead of settling for the first draft."
+            },
+            {
+              "title": "Two weeks of post ideas",
+              "text": "Give me 10 post ideas for a [type of business] for the next two weeks. Mix promotion, useful tips, and behind-the-scenes. One line each.",
+              "why": "Kills the \"what do I post today\" blank page for a fortnight at a time."
+            }
+          ]
+        },
+        {
+          "name": "Selling",
+          "prompts": [
+            {
+              "title": "Product description",
+              "text": "Write a product description for [product]. Highlight [key benefit] and [key feature]. Keep it under 80 words and easy to scan.",
+              "why": "A word limit forces the punchy, skimmable copy that actually converts."
+            },
+            {
+              "title": "Short ad copy",
+              "text": "Write 3 versions of a short ad for [product or offer] aimed at [customer]. Each under 30 words, with a clear call to action.",
+              "why": "Three angles to test, instead of guessing which one lands."
+            }
+          ]
+        },
+        {
+          "name": "Customers and admin",
+          "prompts": [
+            {
+              "title": "Reply to a review",
+              "text": "Write a polite, professional reply to this customer review. Thank them, address their point, and keep it short: [paste review].",
+              "why": "Good review replies build trust, but they are hard to write when the review stings."
+            },
+            {
+              "title": "Plain-English policy or FAQ",
+              "text": "Draft a short, friendly [returns policy or FAQ answer] for [topic]. Plain language, no legal jargon.",
+              "why": "Clear beats formal for a small business your customers want to like."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Resume and job hunt prompts",
+      "description": "Free copy-paste AI prompts to sharpen your resume, write a cover letter, and prep for interviews. They rework what is true and never invent experience.",
+      "url": "https://glunty.com/ai-prompts/resume-job",
+      "groups": [
+        {
+          "name": "Resume",
+          "prompts": [
+            {
+              "title": "Stronger bullet points",
+              "text": "Rewrite these resume bullet points to start with a strong verb and show impact. Do not invent numbers I did not give you: [paste].",
+              "why": "Verb-first, impact-focused bullets are what recruiters scan for."
+            },
+            {
+              "title": "Tailor to a job",
+              "text": "Here is my resume summary and a job description. Suggest which of my real skills to emphasize, and rephrase my summary to match, without adding false claims. Resume: [paste]. Job: [paste].",
+              "why": "Tailoring to the posting is the single biggest resume win, and the most tedious to do by hand."
+            }
+          ]
+        },
+        {
+          "name": "Cover letter",
+          "prompts": [
+            {
+              "title": "Draft from your notes",
+              "text": "Write a short cover letter for [job title] at [company]. Use only the experience in my notes and keep it to 3 short paragraphs: [paste notes].",
+              "why": "Grounding it in your notes stops the AI from inventing a career you did not have."
+            }
+          ]
+        },
+        {
+          "name": "Interview",
+          "prompts": [
+            {
+              "title": "Practice interview",
+              "text": "Act as an interviewer for a [job title] role. Ask me one common interview question at a time, wait for my answer, then give brief feedback.",
+              "why": "Saying answers out loud beats reading a list of questions."
+            },
+            {
+              "title": "STAR answer",
+              "text": "Help me turn this experience into a STAR-format answer (Situation, Task, Action, Result). Keep it honest to what I tell you: [paste].",
+              "why": "STAR is what interviewers are trained to listen for."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Coding and debugging prompts",
+      "description": "Free copy-paste AI prompts to explain code, find bugs, write tests, and review functions. Get a better pair programmer from ChatGPT, Claude, or Gemini.",
+      "url": "https://glunty.com/ai-prompts/coding",
+      "groups": [
+        {
+          "name": "Understand",
+          "prompts": [
+            {
+              "title": "Explain this code",
+              "text": "Explain what this code does, step by step, and point out anything surprising or risky: [paste code].",
+              "why": "Faster than reading unfamiliar code line by line yourself."
+            },
+            {
+              "title": "Explain an error",
+              "text": "I got this error: [paste]. Explain in plain English what it means, the likely cause, and 2 things to check first.",
+              "why": "Turns a wall of stack trace into a short list of next steps."
+            }
+          ]
+        },
+        {
+          "name": "Fix and improve",
+          "prompts": [
+            {
+              "title": "Targeted debug",
+              "text": "This code is not doing [expected]. Here is the code and what happens: [paste]. Do not rewrite everything; find the smallest likely cause and suggest a targeted fix.",
+              "why": "The \"smallest cause\" instruction stops the AI from rewriting your whole file."
+            },
+            {
+              "title": "Code review",
+              "text": "Review this function for bugs, edge cases, and readability. List issues by severity, most important first: [paste].",
+              "why": "A ranked list tells you what to fix first, not just a pile of nitpicks."
+            }
+          ]
+        },
+        {
+          "name": "Write",
+          "prompts": [
+            {
+              "title": "Unit tests",
+              "text": "Write unit tests for this function, including edge cases and one failure case. Use [test framework]: [paste].",
+              "why": "Edge cases and a failure case are the tests people forget to write."
+            },
+            {
+              "title": "Regex with an explanation",
+              "text": "Write a regex that matches [describe]. Explain each part, and give 2 examples it matches and 2 it does not.",
+              "why": "The examples let you verify the regex without trusting it blindly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Homework survival prompts",
+      "description": "Free copy-paste AI prompts to break down big assignments, plan a study week, and get tutor-style help that never just hands you the answer.",
+      "url": "https://glunty.com/ai-prompts/homework-survival",
+      "groups": [
+        {
+          "name": "Break down the work",
+          "prompts": [
+            {
+              "title": "Turn it into a step list",
+              "text": "Here is my assignment: [paste the full assignment or rubric]. Break it into a numbered list of concrete steps I can do in order, from first to last. For each step, say what \"done\" looks like. Do not do any of the steps for me - I want the plan, not the work.",
+              "why": "A vague assignment feels impossible until it becomes a short list of small, obvious moves."
+            },
+            {
+              "title": "Decode a confusing prompt",
+              "text": "I do not fully understand what this assignment is asking for: [paste the prompt]. In plain language, tell me what my teacher actually wants, what the key verbs (like analyze, compare, argue) require me to do, and any hidden requirements I might miss. Then list 3 questions I should ask my teacher if I am still unsure.",
+              "why": "Half of a bad grade comes from answering a question you misread, not from weak effort."
+            },
+            {
+              "title": "Estimate how long it takes",
+              "text": "Here are the steps for my assignment: [paste your step list]. Give me a realistic time estimate for each step in minutes, assuming I am an average [grade level] student. Flag which steps usually take longer than people expect, and total it up so I know how many sessions to plan.",
+              "why": "Knowing a task is 90 minutes and not \"forever\" makes it much easier to just start."
+            }
+          ]
+        },
+        {
+          "name": "Plan and focus",
+          "prompts": [
+            {
+              "title": "Build my study week",
+              "text": "Here are my deadlines: [list each assignment, class, and due date]. I can study on these days and times: [your real availability]. Build me a realistic day-by-day plan for the week that front-loads the hardest work, leaves buffer before each deadline, and never schedules more than [X] hours in one day. Keep it simple enough that I will actually follow it.",
+              "why": "A plan built around your real calendar beats a perfect plan you cannot keep."
+            },
+            {
+              "title": "Beat the blank page",
+              "text": "I am procrastinating on [assignment] because it feels overwhelming. Give me the single smallest first step I can finish in under 5 minutes to get moving - something so easy it feels almost silly. Then tell me the next tiny step after that. Do not lecture me about time management.",
+              "why": "Momentum starts with one absurdly small action, not with a burst of motivation."
+            },
+            {
+              "title": "Plan a 25-minute session",
+              "text": "I have one 25-minute block to work on [assignment]. Given where I am right now ([describe what you have done so far]), tell me the most useful thing to focus on for these 25 minutes and what I should aim to have finished by the end. Give me a 2-line focus goal I can keep on screen.",
+              "why": "A short block with one clear target gets more done than an open-ended plan to study all night."
+            }
+          ]
+        },
+        {
+          "name": "Get unstuck honestly",
+          "prompts": [
+            {
+              "title": "Tutor that makes me try first",
+              "text": "Be my tutor for [subject and topic]. House rule: never give me the final answer until I have made a genuine attempt. When I am stuck, ask me a guiding question or give me a hint, then wait for my response. If I ask you to just tell me the answer, remind me of this rule and give me a smaller hint instead. Start by asking what I am working on.",
+              "why": "Hints keep the learning yours, so the understanding is still there on test day when AI is not."
+            },
+            {
+              "title": "Check my understanding",
+              "text": "I think I understand [concept], but I want to be sure before I use it in my assignment. Here is my explanation in my own words: [write your understanding]. Point out anything I got wrong or left out, rate how solid my grasp is from 1 to 10, and ask me one question that would expose a gap if I have one. Do not rewrite it for me.",
+              "why": "Explaining it back in your own words is the fastest way to find the shaky spot before it costs you marks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Essay workflow prompts",
+      "description": "Free AI prompts for essay thesis, outline, evidence, and feedback. They structure and critique your work; you write every sentence yourself.",
+      "url": "https://glunty.com/ai-prompts/essay-workflow",
+      "groups": [
+        {
+          "name": "Find your argument",
+          "prompts": [
+            {
+              "title": "Turn a topic into a thesis",
+              "text": "I want to write an argumentative essay about [topic]. Give me 3 possible thesis statements I could defend, each taking a clear and debatable position. For each one, tell me in a sentence what side I would be arguing against. I will pick one and write the essay myself.",
+              "why": "A thesis someone could argue against is the start of a real essay, not a summary."
+            },
+            {
+              "title": "Pressure-test your thesis",
+              "text": "Here is my working thesis: [paste thesis]. Tell me honestly whether it is too broad, too obvious, or not actually arguable. If it has any of those problems, ask me the questions I need to answer to make it sharper. Do not rewrite it for me.",
+              "why": "Catching a weak thesis now saves you from an essay that goes nowhere."
+            },
+            {
+              "title": "List the counterarguments",
+              "text": "My thesis is [paste thesis]. List the 3 strongest objections a reader could raise against it, and for each one note what I would need to address to answer it. I will decide how to respond in my own words.",
+              "why": "Naming the objections you will face makes your argument stronger and more honest."
+            }
+          ]
+        },
+        {
+          "name": "Structure and evidence",
+          "prompts": [
+            {
+              "title": "One-line-per-section outline",
+              "text": "Help me outline an essay with this thesis: [paste thesis]. Suggest a logical order of sections and write one line describing the job each section does. Do not write the actual paragraphs - I will write every sentence myself.",
+              "why": "A skeleton keeps you organized while leaving all the real writing to you."
+            },
+            {
+              "title": "What evidence each point needs",
+              "text": "Here are my main points: [paste your points]. For each point, tell me what kind of evidence or example would support it (a statistic, a type of source, a specific case) so I know what to go find. I will do the research and write it up myself.",
+              "why": "Knowing what proof each point needs turns vague claims into a research to-do list."
+            },
+            {
+              "title": "Topic-sentence plan",
+              "text": "Based on my thesis [paste thesis] and points [paste points], give me a blank plan: one prompt per body paragraph telling me what that paragraph should accomplish, with the topic sentence left for me to write. I will fill in every sentence.",
+              "why": "A plan that leaves the sentences blank guides your structure without writing for you."
+            }
+          ]
+        },
+        {
+          "name": "Feedback on your own draft",
+          "prompts": [
+            {
+              "title": "Critique structure and logic",
+              "text": "Here is a draft I wrote: [paste draft]. Give me feedback only on the structure and logic - where the argument jumps, where a paragraph is out of order, or where a claim lacks support. Point to the problems but do not rewrite any sentences for me.",
+              "why": "Feedback on the reasoning helps you fix the draft while keeping it entirely your own writing."
+            },
+            {
+              "title": "Does every paragraph earn its place",
+              "text": "Here is my draft and my thesis: [paste thesis, then draft]. For each paragraph, tell me in one line whether it clearly supports the thesis or drifts off topic. Flag any that wander, but let me decide how to fix them.",
+              "why": "Checking each paragraph against the thesis catches the ones quietly padding your word count."
+            },
+            {
+              "title": "Pre-submit revision checklist",
+              "text": "I am about to revise the essay I wrote about [topic]. Give me a checklist of things to look for on my own re-read: thesis clarity, paragraph focus, transitions, evidence, and anything else worth checking. I will do the revising myself.",
+              "why": "A checklist turns a nervous final read into a calm, thorough pass you control."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Math and science check prompts",
+      "description": "Free AI prompts that find where your work went wrong, explain concepts, and generate practice problems, without handing you the final answer.",
+      "url": "https://glunty.com/ai-prompts/math-science-check",
+      "groups": [
+        {
+          "name": "Find my mistake",
+          "prompts": [
+            {
+              "title": "First wrong step only",
+              "text": "Here is a problem and my full attempt: [paste the problem, then paste every step of your work]. Do not give me the final answer. Find the first step where I go wrong, tell me what kind of error it is (algebra, sign, formula, arithmetic), and ask me one question that nudges me toward the fix. Stop there and wait for my reply.",
+              "why": "Fixing the earliest error usually clears up everything downstream on its own."
+            },
+            {
+              "title": "Check my units and setup",
+              "text": "Here is a word problem and how I set it up: [paste the problem and your equation or diagram, with units]. Before I solve it, check only my setup: are the units consistent, did I convert correctly, and does the equation match what the problem is actually asking? Point out any mismatch but do not solve it for me.",
+              "why": "Most science mistakes are baked into the setup long before the arithmetic starts."
+            },
+            {
+              "title": "Is my approach worth grinding?",
+              "text": "Here is a problem and the method I plan to use: [paste the problem and describe your intended approach in a sentence or two]. Do not solve it. Just tell me whether this approach will actually get to the answer, and if not, what general strategy would fit better - without revealing the steps or the result.",
+              "why": "A two minute sanity check beats twenty minutes down a dead end."
+            }
+          ]
+        },
+        {
+          "name": "Understand the method",
+          "prompts": [
+            {
+              "title": "Explain it with one worked example",
+              "text": "Explain this concept to me from scratch as if I am seeing it for the first time: [name the concept or paste the formula]. Give the plain-English idea first, then walk through one worked example that is NOT my homework problem so I still have to do mine myself. Keep it short and check my understanding with a quick question at the end.",
+              "why": "A neutral example teaches the pattern without doing your actual assignment for you."
+            },
+            {
+              "title": "Why does this step work?",
+              "text": "In this method I keep memorizing without understanding: [paste the step or rule, for example \"flip and multiply when dividing fractions\" or \"why we set the derivative to zero\"]. Explain WHY that step works - the reasoning underneath it - not just when to do it. Use a simple analogy if it helps.",
+              "why": "Understanding the reason means you can rebuild the step even when you forget it."
+            }
+          ]
+        },
+        {
+          "name": "Practice without answers",
+          "prompts": [
+            {
+              "title": "Problems at my level, answers hidden",
+              "text": "Generate 5 practice problems on this topic: [name the topic] at a [beginner / intermediate / advanced] level. Do NOT show any answers yet. I will attempt them and paste my work back to you. Only then, check each one and tell me where I went wrong without simply stating the correct final answer.",
+              "why": "Withholding the key forces a real attempt, which is where the learning happens."
+            },
+            {
+              "title": "Quiz me one question at a time",
+              "text": "Act as a spaced-review tutor for this material: [paste your notes, formulas, or topic list]. Ask me ONE question at a time and wait for my answer. If I get it right, move to a slightly harder one; if I miss it, ask an easier follow-up on the same idea before moving on. Do not dump all the questions or answers at once.",
+              "why": "One question at a time with feedback mimics how tutors actually build recall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Work email prompts",
+      "description": "Free copy-paste AI prompts for PTO requests, deadline pushback, raise conversations, and professional disagreement. You supply the facts.",
+      "url": "https://glunty.com/ai-prompts/workplace-email-arsenal",
+      "groups": [
+        {
+          "name": "Everyday requests",
+          "prompts": [
+            {
+              "title": "Request time off",
+              "text": "Write a short, professional email to my manager requesting paid time off. Dates I want off: [dates]. Reason (keep it brief, only if I want to share it): [reason or leave blank]. Note that I will [wrap up or hand off my open work] before I leave. Keep it warm, clear, and easy to say yes to.",
+              "why": "A clean request with a handoff plan is the fastest path to a yes."
+            },
+            {
+              "title": "Ask to work from home",
+              "text": "Write a brief, polite email asking my manager if I can work from home on [date] because [reason]. Reassure them I will be fully reachable, in meetings as normal, and hitting [what I am responsible for that day]. Keep it low-key and confident, not apologetic.",
+              "why": "Framing it around coverage, not permission, makes a one-off request feel routine."
+            },
+            {
+              "title": "Status update to my manager",
+              "text": "Turn these rough notes into a clear status update email for my manager: [paste notes]. Organize it as: what is done, what is in progress, what is blocked or needs a decision, and next steps. Keep it scannable and under 150 words.",
+              "why": "A structured update saves your manager from chasing you and makes you look on top of it."
+            }
+          ]
+        },
+        {
+          "name": "Say no and push back",
+          "prompts": [
+            {
+              "title": "Decline extra work",
+              "text": "Help me politely decline taking on [new task or request] because I am already committed to [current priorities]. Offer a tradeoff, such as doing it after [date] or dropping or delaying [lower-priority item] to make room. Keep it collaborative and solution-focused, never defensive: [paste the request].",
+              "why": "Pairing a no with a tradeoff shows you are managing priorities, not dodging work."
+            },
+            {
+              "title": "Push back on a deadline",
+              "text": "Write a respectful email pushing back on the deadline of [date] for [project], which is not realistic because [reason]. Do not just say no: propose a specific alternative, like a later date of [date] or delivering [a smaller first piece] on time. Keep the tone calm and focused on doing it well: [paste details].",
+              "why": "Managers accept pushback far more easily when it comes with a concrete alternative."
+            },
+            {
+              "title": "Flag that I am at capacity",
+              "text": "Help me write a calm, professional message to my manager letting them know I am at or near capacity before it becomes a problem. My current workload: [list what is on my plate]. Ask them to help me prioritize or reassign something, and frame it as protecting the quality of my work. No drama, no blame.",
+              "why": "Raising capacity early is a professional signal, not a complaint, and it prevents a burnout blowup."
+            }
+          ]
+        },
+        {
+          "name": "Harder conversations",
+          "prompts": [
+            {
+              "title": "Open a raise conversation",
+              "text": "Help me write a short email asking my manager to schedule a conversation about my compensation. Ground it in my contributions: [list what I have accomplished, added responsibilities, or results with numbers if I have them]. Keep it confident and specific, not entitled, and ask for a meeting rather than making the case in the email itself.",
+              "why": "Leading with evidence and asking for a meeting sets up the raise talk without cornering anyone."
+            },
+            {
+              "title": "Disagree with my boss",
+              "text": "Help me disagree with my boss respectfully in writing. Their position: [what they decided or proposed]. My concern and reasoning: [my view and why]. Acknowledge their point first, state my perspective clearly, and end by deferring to their call or proposing a next step. Keep it professional and low-ego: [paste context].",
+              "why": "A disagreement that starts with acknowledgment reads as thoughtful, not insubordinate."
+            },
+            {
+              "title": "Set an after-hours boundary",
+              "text": "Help me write a polite message setting a boundary about after-hours messages. The situation: [what has been happening, for example messages late at night or on weekends]. I want to keep being a reliable teammate during work hours while protecting my off time. Suggest when I will realistically respond and how to reach me if something is truly urgent.",
+              "why": "Naming your response window plus an urgent-only exception makes the boundary easy to respect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Refund and escalation prompts",
+      "description": "Free copy-paste AI prompts for refund requests, warranty claims, manager escalation, and chargeback letters. Your facts and their policy only.",
+      "url": "https://glunty.com/ai-prompts/customer-service-escalation",
+      "groups": [
+        {
+          "name": "Ask clearly",
+          "prompts": [
+            {
+              "title": "First refund request",
+              "text": "Write a short, polite email requesting a refund (or replacement, my choice) for an order that arrived faulty. Use only these facts: order number [number], ordered on [date], item [product], and the problem is [describe what is actually wrong]. State clearly what I want: [refund or replacement] by [reasonable date]. Keep it factual, no anger.",
+              "why": "Turns a frustrating problem into a clear, answerable ask."
+            },
+            {
+              "title": "Warranty claim",
+              "text": "Draft a warranty claim for [product], bought on [date] from [seller], warranty reference [number if you have one]. Describe only the real fault: [what stopped working and when]. Quote the seller's own stated warranty terms: [paste the relevant line]. Ask them to repair, replace, or refund under that policy.",
+              "why": "Anchors your claim to their written warranty, not your mood."
+            },
+            {
+              "title": "Cancel and refund a subscription",
+              "text": "Write a clear message to cancel my subscription to [service], account [email or ID], and request a refund of the last charge of [amount] on [date]. Give the real reason: [for example, charged after cancelling, or auto-renewed without notice]. Reference their refund policy: [paste the relevant line]. Ask for written confirmation of the cancellation.",
+              "why": "Cancels and asks for your money back in one calm message."
+            }
+          ]
+        },
+        {
+          "name": "Escalate calmly",
+          "prompts": [
+            {
+              "title": "Escalate to a supervisor",
+              "text": "I already asked for [refund, replacement, or fix] and was told no. Write a calm message asking to escalate to a supervisor. Summarize only the facts so far: order [number], the problem [describe], what I requested [request], and their response [what they said]. Do not raise the tone, just ask a more senior person to review it.",
+              "why": "Moves you up the ladder without burning the bridge."
+            },
+            {
+              "title": "Rewrite my angry draft",
+              "text": "Rewrite this message so it stays firm but calm and gets a better result. Keep every fact, remove the insults and threats: [paste your angry draft]. The outcome I want is [state it plainly].",
+              "why": "Keeps the facts and the pressure, drops the parts that get you ignored."
+            }
+          ]
+        },
+        {
+          "name": "Formal steps",
+          "prompts": [
+            {
+              "title": "Chargeback letter to your bank",
+              "text": "Help me write a clear, factual chargeback request to my bank for a charge of [amount] on [date] to [merchant]. State the facts: what I paid for [item or service], what went wrong [describe], the dates I contacted the merchant [dates], and their response [what they said, or that they did not reply]. Reference the merchant's own policy: [paste the relevant line]. Ask the bank to reverse the charge.",
+              "why": "Gives your bank the timeline and evidence a dispute actually needs."
+            },
+            {
+              "title": "Complaint to a consumer body",
+              "text": "Write a short, neutral complaint summary I can submit to [consumer protection body or ombudsman]. Include only: the company [name], what I bought [item] on [date] for [amount], the problem [describe], the steps I have already taken [list], and the outcome I am seeking [state it]. Keep it factual and under one page.",
+              "why": "A tidy, factual summary is what these bodies can actually act on."
+            },
+            {
+              "title": "Get it in writing",
+              "text": "Draft a brief message asking [company or agent name] to confirm in writing what we agreed on [date or call]: [summarize exactly what was promised, including amount, action, and date]. Ask them to reply confirming these points so we both have a record.",
+              "why": "A verbal promise you cannot prove is a promise you may not get."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tenant letter prompts",
+      "description": "Free AI prompt templates for repair requests, deposit returns, and disputing deductions. Fill in your facts. Templates only, not legal advice.",
+      "url": "https://glunty.com/ai-prompts/landlord-tenant-letters",
+      "groups": [
+        {
+          "name": "Repairs and maintenance",
+          "prompts": [
+            {
+              "title": "Request a repair",
+              "text": "Write a short, polite letter asking my landlord to repair a problem in my rental. The issue is [describe the problem, for example a leaking kitchen tap]. It started on [date] and it affects [how it affects daily living]. Ask for the repair to be done within [a reasonable timeframe, for example 14 days], offer reasonable access for a visit, and ask them to confirm in writing. Keep it firm but friendly. My name is [name] and the address is [address].",
+              "why": "A specific problem plus a clear deadline is easier to act on than a vague complaint."
+            },
+            {
+              "title": "Follow up on an ignored repair",
+              "text": "Write a brief follow-up letter about a repair I already reported. I first asked about [the problem] on [date of first request] and it is still not fixed. Politely restate the issue, mention that I have not had a reply or a repair yet, and ask for an update and a date by which it will be done. Keep the tone calm and factual, not angry. My name is [name] and the address is [address].",
+              "why": "A dated follow-up shows a paper trail and keeps the pressure polite."
+            },
+            {
+              "title": "Document the problem",
+              "text": "Help me write a short note for my own records that documents a maintenance problem in my rental. Turn these details into a clear, dated log: the problem is [describe it], I first noticed it on [date], I reported it on [date and how, for example email or phone], and I took photos on [date]. List the facts in plain order and leave a line where I can add what happens next. Do not exaggerate anything.",
+              "why": "Dated notes and photo references are your record if the issue is ever disputed."
+            }
+          ]
+        },
+        {
+          "name": "Deposit and move-out",
+          "prompts": [
+            {
+              "title": "Ask for your deposit back",
+              "text": "Write a polite letter requesting the return of my security deposit. I moved out of [address] on [move-out date] and left the place [clean and undamaged, or describe its condition]. My deposit was [amount]. Ask for the full deposit to be returned to [forwarding address or bank details] within [the timeframe your local rules allow, if you know it], and ask that if any deductions are planned, they send me an itemized list with receipts. Keep it courteous. My name is [name].",
+              "why": "Giving your move-out date and forwarding address removes the usual excuses for delay."
+            },
+            {
+              "title": "Dispute a deduction",
+              "text": "Write a calm, factual letter disputing a deduction from my deposit. The landlord withheld [amount] for [reason they gave]. I disagree because [your reason, for example the item was already worn when I moved in, or it is normal wear and tear]. Reference any proof I have, such as [move-in photos dated (date) or the inventory report]. Ask them to review the deduction and refund it, and to reply in writing by [date]. Stay polite and stick to the facts.",
+              "why": "Naming the exact charge and your evidence keeps the dispute concrete and hard to brush off."
+            }
+          ]
+        },
+        {
+          "name": "Notices and clarity",
+          "prompts": [
+            {
+              "title": "Draft a notice to vacate",
+              "text": "Help me draft a notice to my landlord that I am ending my tenancy. Fill in this frame clearly: I, [name], am giving notice to end my tenancy at [address]. My intended move-out date is [date]. Note that I am giving [number] days notice as required by [my lease or local rule, which I will verify myself]. Ask for confirmation in writing and for details on the move-out inspection and deposit return. Keep it brief and businesslike.",
+              "why": "A clean, dated notice with your move-out date is the part landlords most need in writing."
+            },
+            {
+              "title": "Cool down an angry message",
+              "text": "Rewrite this message to my landlord so it stays calm, factual, and polite while still making my point firmly. Remove any insults, threats, or heated language, keep every real fact, and end with a clear request or question. Here is my draft: [paste your angry version].",
+              "why": "A calm letter is taken more seriously and is safer to have on record than an angry one."
+            },
+            {
+              "title": "Explain a lease clause",
+              "text": "Explain this clause from my lease in plain English so I understand what it actually means for me as a tenant. Tell me what it requires me to do, what it lets the landlord do, and any deadline or notice period it mentions. Flag anything that sounds unusual so I can look it up. Do not tell me it is legal advice, just help me read it. Here is the clause: [paste the clause].",
+              "why": "Plain-English wording helps you see your obligations before you sign or act."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Medical bill appeal prompts",
+      "description": "Free AI prompts to decode an EOB, request an itemized bill, and draft an appeal for a denied claim. Informational only, not medical or legal advice.",
+      "url": "https://glunty.com/ai-prompts/medical-billing-appeal",
+      "groups": [
+        {
+          "name": "Understand the paperwork",
+          "prompts": [
+            {
+              "title": "Explain my EOB in plain English",
+              "text": "I am going to paste the text of my Explanation of Benefits (EOB). In plain English, explain what each line means, and clearly separate three numbers for each service: the amount the provider billed, the amount my plan allowed, and the amount I owe. Note anything marked as denied, patient responsibility, deductible, copay, or coinsurance, and list any term I should look up. Do not guess at missing numbers - if something is unclear, tell me to verify it with my insurer. Here is my EOB: [paste EOB text].",
+              "why": "Seeing billed, allowed, and owed side by side is the fastest way to catch a charge that does not belong to you."
+            },
+            {
+              "title": "Translate the codes",
+              "text": "I will paste billing and denial codes from my medical bill or EOB exactly as they appear. For each code, tell me in plain English what it generally refers to and what question it should prompt me to ask, and clearly mark any code you are not sure about. Do not invent a meaning for a code you do not recognize - say you are unsure and tell me to confirm it with my provider or insurer. Here are the codes and where each one appeared: [paste codes and context].",
+              "why": "Denial and billing codes are written for insiders, so a plain-English read tells you exactly what to ask about."
+            }
+          ]
+        },
+        {
+          "name": "Get the details right",
+          "prompts": [
+            {
+              "title": "Request an itemized bill",
+              "text": "Draft a short, polite message I can send to my provider's billing office asking for a fully itemized bill (sometimes called a detailed or line-item bill) for my visit. Ask that it list every charge with its code, date of service, description, and price, and ask how they prefer to send it. Keep it factual and friendly, use only the details I give you, and leave a [bracket] anywhere you need information I have not provided. My details: patient name [name], account or bill number [number], date of service [date], provider or facility [name].",
+              "why": "An itemized bill is the document that lets you check every line, since most first bills are only a summary."
+            },
+            {
+              "title": "Compare the bill to my EOB",
+              "text": "I am going to paste two things: my itemized bill and my EOB for the same visit. Compare them line by line and flag anything that does not match, such as a service on the bill that is not on the EOB, a duplicate charge, a different amount, or a date that does not line up. Present it as a simple table of matches and mismatches, and for each mismatch write one plain-English question I could ask. Do not assume a mismatch is an error - just flag it for me to verify with my provider and insurer. Itemized bill: [paste bill]. EOB: [paste EOB].",
+              "why": "Lining the two documents up next to each other is how honest billing mistakes actually get found."
+            },
+            {
+              "title": "Questions for the billing office",
+              "text": "Based on the bill and EOB details I paste below, give me a short, organized list of clear questions to ask my provider's billing office by phone or in writing. Group them by topic (charges I do not recognize, codes, what my insurer already paid, and what I owe), and keep each question specific and polite. Only use the facts I provide, and mark anything that needs a number I have not given. Here are my details: [paste bill and EOB details].",
+              "why": "Walking in with specific questions keeps the call short and gets you real answers."
+            }
+          ]
+        },
+        {
+          "name": "Draft an appeal or ask for help",
+          "prompts": [
+            {
+              "title": "Draft an appeal letter",
+              "text": "Help me draft a clear, factual appeal letter for a denied medical claim using only the facts I provide - do not add any diagnosis, service, or reason I have not written. The letter should state who I am, the claim and its denial, why I am asking for a review, and a polite request for a written decision, and it should leave a [bracket] anywhere information is missing. Remind me at the end to check my plan's appeal deadline and required address or form before sending. My facts: patient name [name], member ID [id], claim number [number], date of service [date], service denied [as written on my paperwork], stated reason for denial [as written], and why I believe it should be covered [my own words].",
+              "why": "A calm, fact-only letter that quotes your own paperwork reads as far more credible than an emotional one."
+            },
+            {
+              "title": "Ask about financial assistance",
+              "text": "Draft a polite message I can send to my hospital or provider asking whether I qualify for financial assistance or charity care, and what documents or application they need from me. Ask them to pause collection while my application is reviewed if that is their policy, and keep the tone respectful and factual. Use only the details I provide and leave a [bracket] for anything missing. My details: patient name [name], account or bill number [number], total amount owed [amount], and a brief note on my situation [your own words].",
+              "why": "Many hospitals have financial assistance programs that go unused simply because no one asks."
+            },
+            {
+              "title": "Ask about a payment plan",
+              "text": "Draft a short, courteous message asking my provider's billing office about a payment plan or a possible reduction on my balance. Ask what monthly amount they can accept, whether interest applies, and whether a discount is available for paying in full, and make clear I intend to pay what I fairly owe. Use only what I provide and leave a [bracket] for anything missing. My details: account or bill number [number], total balance [amount], and what I can realistically pay per month [amount].",
+              "why": "Asking about a plan or discount in writing gives you a record and often a better offer than the first bill."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Small claims prep prompts",
+      "description": "Free AI prompts to organize your timeline, list evidence, and draft a demand letter before small claims court. Organization only, not legal advice.",
+      "url": "https://glunty.com/ai-prompts/small-claims-prep",
+      "groups": [
+        {
+          "name": "Organize your case",
+          "prompts": [
+            {
+              "title": "Build a timeline",
+              "text": "Here are my rough notes about a dispute, in no particular order: [paste your notes]. Turn them into a clear timeline. List each event as a line starting with the date [use my dates], then a short factual description of what happened. Keep it neutral, do not add anything I did not write, and flag any spot where a date or detail is missing so I can fill it in.",
+              "why": "A dated timeline is the backbone of your case and shows you exactly what still needs pinning down."
+            },
+            {
+              "title": "List my evidence",
+              "text": "Based on this dispute: [paste your timeline or summary]. Make a simple table of the evidence I might have for each key fact, with columns for the fact, the proof I already have [I will fill in what exists, like a receipt, text, email, or photo], and any proof that is missing. Do not assume I have anything I did not mention. End with a short list of gaps I should try to fill.",
+              "why": "Seeing each claim next to its proof tells you where you are strong and where you need to gather more."
+            },
+            {
+              "title": "Summarize the dispute",
+              "text": "Using only these facts [paste your notes or timeline], write a neutral summary of my dispute in 3 to 5 plain sentences: who is involved, what was agreed or expected, what went wrong, and what I say I am owed [use my real amount in brackets]. No opinions, no adjectives, no guesses. If a fact is unclear, leave a [bracket] for me to complete.",
+              "why": "A short neutral summary keeps you honest and gives you a base you can reuse everywhere else."
+            }
+          ]
+        },
+        {
+          "name": "The demand letter",
+          "prompts": [
+            {
+              "title": "Draft the demand",
+              "text": "Help me write a firm, polite demand letter using only these facts: [paste your summary and timeline]. It should state plainly what happened, what I am asking for [my specific amount or action in brackets], and a clear deadline to respond [my chosen date]. Keep it factual and calm, no threats and no insults. Leave brackets for my name, the recipient, addresses, and the date. Do not add facts I did not give you.",
+              "why": "A calm, specific letter often settles the matter and, if it does not, shows a court you tried to resolve it first."
+            },
+            {
+              "title": "Follow up if ignored",
+              "text": "I sent a demand letter on [date] asking for [my request] by [deadline] and got no response. Write a short, professional follow-up that references the first letter, restates the request and a new final deadline [my date], and notes that I will consider my other options if I do not hear back. Keep it brief and factual, with brackets for my details. Do not invent any new claims.",
+              "why": "A documented follow-up shows you gave a fair chance to respond before taking further steps."
+            },
+            {
+              "title": "Calm down an angry draft",
+              "text": "Here is a draft I wrote while frustrated: [paste your draft]. Rewrite it to be calm, factual, and credible while keeping every real fact and my requested amount. Remove insults, sarcasm, and threats, and keep it short. Return only the rewritten version, and point out any sentence that stated a fact I should double-check before sending.",
+              "why": "A measured tone reads as more credible than an angry one, to both the other side and a judge."
+            }
+          ]
+        },
+        {
+          "name": "Prepare to present",
+          "prompts": [
+            {
+              "title": "Explain it out loud",
+              "text": "Turn my case into a simple point-by-point summary I could say out loud in a few minutes: [paste your summary and timeline]. Use short numbered points in the order the events happened, each in plain spoken English, ending with what I am asking for [my amount or outcome]. Keep it to only the facts I gave you so I can practice explaining it clearly and calmly.",
+              "why": "Practicing a clear, ordered account makes it far easier to stay composed when you present it."
+            },
+            {
+              "title": "Before you file checklist",
+              "text": "Act as an organizer, not a lawyer. Based on my dispute [paste your summary], give me two lists. First, the key questions I should be able to answer before filing anything: who I am suing, what exactly happened, the dates involved, how much I am claiming, and what proof supports each part. Second, a checklist of documents and records I should gather and bring. Remind me to confirm the actual rules, forms, deadlines, and fees with my local small claims court.",
+              "why": "Answering the basic questions and gathering documents in advance keeps you from scrambling later."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

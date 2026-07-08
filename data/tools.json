@@ -1,0 +1,1118 @@
+{
+  "source": "https://glunty.com",
+  "generated": "see git history",
+  "totalTools": 177,
+  "categories": [
+    {
+      "name": "Encoders, decoders, and validators",
+      "slug": "encoders",
+      "url": "https://glunty.com/tools/encoders",
+      "tools": [
+        {
+          "title": "URL encoder / decoder",
+          "description": "Percent-encode strings for URLs.",
+          "url": "https://glunty.com/url-encoder",
+          "ai": false
+        },
+        {
+          "title": "Base64 encoder / decoder",
+          "description": "Standard or URL-safe base64.",
+          "url": "https://glunty.com/base64-encoder",
+          "ai": false
+        },
+        {
+          "title": "HTML entity encoder / decoder",
+          "description": "Named or numeric entities.",
+          "url": "https://glunty.com/html-entity-encoder",
+          "ai": false
+        },
+        {
+          "title": "JSON formatter / validator",
+          "description": "Format, validate, minify JSON.",
+          "url": "https://glunty.com/json-formatter",
+          "ai": false
+        },
+        {
+          "title": "JWT decoder + claims explainer",
+          "description": "Decode JWTs and explain standard claims.",
+          "url": "https://glunty.com/jwt-decoder",
+          "ai": false
+        },
+        {
+          "title": "IP address validator (IPv4 + IPv6)",
+          "description": "Validate addresses and compute CIDR subnets.",
+          "url": "https://glunty.com/ip-validator",
+          "ai": false
+        },
+        {
+          "title": "Kubernetes manifest validator",
+          "description": "Quick structural pre-check for k8s YAML.",
+          "url": "https://glunty.com/k8s-validator",
+          "ai": false
+        },
+        {
+          "title": "TOML formatter / validator",
+          "description": "Validate and reformat TOML.",
+          "url": "https://glunty.com/toml-formatter",
+          "ai": false
+        },
+        {
+          "title": "ROT13 / Caesar cipher",
+          "description": "Adjustable shift cipher (toy, not security).",
+          "url": "https://glunty.com/rot13",
+          "ai": false
+        },
+        {
+          "title": "Regex tester",
+          "description": "Test a regex live with match highlighting and capture groups.",
+          "url": "https://glunty.com/regex-tester",
+          "ai": false
+        },
+        {
+          "title": "URL parser and query-string breakdown",
+          "description": "Break a URL into parts and decode its query-string parameters.",
+          "url": "https://glunty.com/url-parser",
+          "ai": false
+        },
+        {
+          "title": "XML formatter / validator",
+          "description": "Beautify, minify, and check well-formedness.",
+          "url": "https://glunty.com/xml-formatter",
+          "ai": false
+        },
+        {
+          "title": "SQL formatter / beautifier",
+          "description": "Format SQL with dialect, keyword case, and indent options.",
+          "url": "https://glunty.com/sql-formatter",
+          "ai": false
+        },
+        {
+          "title": "Binary to text converter",
+          "description": "Two-way: text to binary and binary to text, UTF-8 correct.",
+          "url": "https://glunty.com/binary-to-text",
+          "ai": false
+        },
+        {
+          "title": "HTML to text converter",
+          "description": "Strip HTML tags to clean plain text; keeps line breaks, decodes entities.",
+          "url": "https://glunty.com/html-to-text",
+          "ai": false
+        },
+        {
+          "title": "Morse code translator (two-way)",
+          "description": "Text to Morse and Morse to text, International code, one-click copy.",
+          "url": "https://glunty.com/morse-code-translator",
+          "ai": false
+        },
+        {
+          "title": "Credit card validator (Luhn)",
+          "description": "Check the Luhn checksum, detect the card brand, and verify length.",
+          "url": "https://glunty.com/credit-card-validator",
+          "ai": false
+        }
+      ]
+    },
+    {
+      "name": "Generators and converters",
+      "slug": "generators",
+      "url": "https://glunty.com/tools/generators",
+      "tools": [
+        {
+          "title": "PDF toolkit (merge, split, organize)",
+          "description": "Merge, split, reorder, rotate, and delete PDF pages in your browser.",
+          "url": "https://glunty.com/pdf-tools",
+          "ai": false
+        },
+        {
+          "title": "Images to PDF (JPG or PNG to PDF)",
+          "description": "Combine JPG, PNG, or WebP images into one PDF; reorder and pick a page size.",
+          "url": "https://glunty.com/images-to-pdf",
+          "ai": false
+        },
+        {
+          "title": "PDF to JPG (PDF pages to images)",
+          "description": "Convert each PDF page to a JPG or PNG; download one page or all as a ZIP.",
+          "url": "https://glunty.com/pdf-to-jpg",
+          "ai": false
+        },
+        {
+          "title": "Invoice generator (free PDF)",
+          "description": "Make a professional PDF invoice with line items and tax; nothing uploaded.",
+          "url": "https://glunty.com/invoice-generator",
+          "ai": false
+        },
+        {
+          "title": "Resume builder (free PDF, no sign-up)",
+          "description": "Build a clean resume and download the PDF free; no watermark, nothing uploaded.",
+          "url": "https://glunty.com/resume-builder",
+          "ai": false
+        },
+        {
+          "title": "UUID generator (v4 + v7)",
+          "description": "Random or time-ordered, bulk supported.",
+          "url": "https://glunty.com/uuid-generator",
+          "ai": false
+        },
+        {
+          "title": "Hash generator (MD5, SHA-256, SHA-512)",
+          "description": "All five common hash algorithms in parallel.",
+          "url": "https://glunty.com/hash-generator",
+          "ai": false
+        },
+        {
+          "title": "Color picker / converter",
+          "description": "Hex, RGB, HSL, live-synced.",
+          "url": "https://glunty.com/color-picker",
+          "ai": false
+        },
+        {
+          "title": "JSON to TypeScript interface",
+          "description": "Generate TS interfaces from a JSON sample.",
+          "url": "https://glunty.com/json-to-typescript",
+          "ai": false
+        },
+        {
+          "title": "CSV to Markdown table",
+          "description": "Quoted fields, header toggle, auto-delimit.",
+          "url": "https://glunty.com/csv-to-markdown-table",
+          "ai": false
+        },
+        {
+          "title": "Markdown to JIRA wiki format",
+          "description": "Headings, code, links, lists.",
+          "url": "https://glunty.com/markdown-to-jira",
+          "ai": false
+        },
+        {
+          "title": "Markdown to Confluence storage",
+          "description": "Storage-format XML for the REST API.",
+          "url": "https://glunty.com/markdown-to-confluence",
+          "ai": false
+        },
+        {
+          "title": "SVG to favicon set",
+          "description": "Five PNG sizes plus the HTML link snippet.",
+          "url": "https://glunty.com/svg-to-favicon",
+          "ai": false
+        },
+        {
+          "title": "Terraform .tfvars formatter",
+          "description": "Align equals, optional sort.",
+          "url": "https://glunty.com/terraform-tfvars-formatter",
+          "ai": false
+        },
+        {
+          "title": "Curl command parser",
+          "description": "Read a curl command as a structured request.",
+          "url": "https://glunty.com/curl-parser",
+          "ai": false
+        },
+        {
+          "title": "Unix timestamp / epoch converter",
+          "description": "Timestamp to date and back, live clock, copy buttons.",
+          "url": "https://glunty.com/unix-timestamp-converter",
+          "ai": false
+        },
+        {
+          "title": "Password and token generator",
+          "description": "Strong passwords and hex or base64url tokens, in-browser.",
+          "url": "https://glunty.com/password-generator",
+          "ai": false
+        },
+        {
+          "title": "Number base converter",
+          "description": "Binary, octal, decimal, hex, and any base 2-36.",
+          "url": "https://glunty.com/number-base-converter",
+          "ai": false
+        },
+        {
+          "title": "CSV to JSON converter",
+          "description": "Two-way CSV/JSON. Quoted fields, header toggle, auto-delimit.",
+          "url": "https://glunty.com/csv-to-json",
+          "ai": false
+        },
+        {
+          "title": "JSON to YAML converter",
+          "description": "Two-way JSON and YAML, configurable indent, inline errors.",
+          "url": "https://glunty.com/json-to-yaml",
+          "ai": false
+        },
+        {
+          "title": "Markdown to HTML converter",
+          "description": "Live preview plus copyable HTML source.",
+          "url": "https://glunty.com/markdown-to-html",
+          "ai": false
+        },
+        {
+          "title": "Bcrypt hash generator + verifier",
+          "description": "Hash a password with a cost factor, or verify a bcrypt hash.",
+          "url": "https://glunty.com/bcrypt-generator",
+          "ai": false
+        },
+        {
+          "title": "QR code generator",
+          "description": "QR for URLs, WiFi, and contacts. Custom colors, PNG or SVG.",
+          "url": "https://glunty.com/qr-code-generator",
+          "ai": false
+        },
+        {
+          "title": "Spin the wheel (random picker)",
+          "description": "Add options, spin the wheel to pick a random winner, share it by link.",
+          "url": "https://glunty.com/spin-the-wheel",
+          "ai": false
+        },
+        {
+          "title": "Temperature converter (C, F, K)",
+          "description": "Celsius, Fahrenheit, and Kelvin, live-synced in your browser.",
+          "url": "https://glunty.com/temperature-converter",
+          "ai": false
+        },
+        {
+          "title": "Roman numeral converter",
+          "description": "Two-way Roman numeral and number converter, 1 to 3999, live.",
+          "url": "https://glunty.com/roman-numeral-converter",
+          "ai": false
+        },
+        {
+          "title": "Length converter (metric + imperial)",
+          "description": "mm, cm, m, km, inches, feet, yards, and miles, live-synced.",
+          "url": "https://glunty.com/length-converter",
+          "ai": false
+        },
+        {
+          "title": "Weight converter (kg, lb, oz)",
+          "description": "Grams, kilograms, pounds, ounces, stones, and tonnes, live-synced.",
+          "url": "https://glunty.com/weight-converter",
+          "ai": false
+        },
+        {
+          "title": "Random number generator",
+          "description": "Random integers in any range, secure crypto RNG, unique mode.",
+          "url": "https://glunty.com/random-number-generator",
+          "ai": false
+        },
+        {
+          "title": "UTM builder (campaign URL)",
+          "description": "Build a tagged campaign URL with utm_source, medium, and campaign.",
+          "url": "https://glunty.com/utm-builder",
+          "ai": false
+        },
+        {
+          "title": "Meta tag generator (SEO + Open Graph)",
+          "description": "SEO, Open Graph, and Twitter Card tags with live counts and escaping.",
+          "url": "https://glunty.com/meta-tag-generator",
+          "ai": false
+        },
+        {
+          "title": "px to rem converter (px, rem, em)",
+          "description": "Convert px, rem, and em at any base font size, live-synced.",
+          "url": "https://glunty.com/rem-px-converter",
+          "ai": false
+        },
+        {
+          "title": "Password strength checker",
+          "description": "Estimate entropy, crack time, and weak spots. Fully in-browser.",
+          "url": "https://glunty.com/password-strength-checker",
+          "ai": false
+        },
+        {
+          "title": "Number to words converter",
+          "description": "Spell a number in English words, or in check and currency style.",
+          "url": "https://glunty.com/number-to-words",
+          "ai": false
+        },
+        {
+          "title": "CSV to HTML table",
+          "description": "Quoted fields, header toggle, delimiter auto-detect, escaping, preview.",
+          "url": "https://glunty.com/csv-to-html-table",
+          "ai": false
+        },
+        {
+          "title": "JSON to XML converter",
+          "description": "Two-way JSON and XML, configurable root element, inline errors.",
+          "url": "https://glunty.com/json-to-xml",
+          "ai": false
+        },
+        {
+          "title": "Markdown table generator",
+          "description": "Editable grid with per-column alignment and copyable GFM table output.",
+          "url": "https://glunty.com/markdown-table-generator",
+          "ai": false
+        },
+        {
+          "title": "Random list generator and shuffler",
+          "description": "Shuffle a list or pick random items and names, crypto-based.",
+          "url": "https://glunty.com/list-randomizer",
+          "ai": false
+        }
+      ]
+    },
+    {
+      "name": "Text tools",
+      "slug": "text",
+      "url": "https://glunty.com/tools/text",
+      "tools": [
+        {
+          "title": "Citation generator (APA, MLA, Chicago)",
+          "description": "Cite websites, books, and journals; build a full reference list in your browser.",
+          "url": "https://glunty.com/citation-generator",
+          "ai": false
+        },
+        {
+          "title": "Text case converter",
+          "description": "camelCase, snake_case, kebab-case, and more at once.",
+          "url": "https://glunty.com/case-converter",
+          "ai": false
+        },
+        {
+          "title": "URL slug generator (slugify)",
+          "description": "Text or title to a clean, URL-safe slug.",
+          "url": "https://glunty.com/slugify",
+          "ai": false
+        },
+        {
+          "title": "Lorem ipsum generator",
+          "description": "Placeholder text by paragraphs, sentences, or words.",
+          "url": "https://glunty.com/lorem-ipsum-generator",
+          "ai": false
+        },
+        {
+          "title": "Word and character counter",
+          "description": "Live words, characters, sentences, reading time, and top words.",
+          "url": "https://glunty.com/word-counter",
+          "ai": false
+        },
+        {
+          "title": "Text diff checker",
+          "description": "Line-level diff with additions and removals, LCS-aligned.",
+          "url": "https://glunty.com/text-diff",
+          "ai": false
+        },
+        {
+          "title": "Sort and dedupe text lines",
+          "description": "Sort, alphabetize, and dedupe a list of lines; natural numeric order.",
+          "url": "https://glunty.com/sort-text-lines",
+          "ai": false
+        },
+        {
+          "title": "Reverse text",
+          "description": "Reverse characters, words, or lines. Unicode-safe, flip each line too.",
+          "url": "https://glunty.com/reverse-text",
+          "ai": false
+        },
+        {
+          "title": "Find and replace text",
+          "description": "Case-insensitive, whole-word, and regex find and replace, live.",
+          "url": "https://glunty.com/find-and-replace",
+          "ai": false
+        },
+        {
+          "title": "Word frequency counter",
+          "description": "Count each word and its keyword density; live, in-browser.",
+          "url": "https://glunty.com/word-frequency-counter",
+          "ai": false
+        },
+        {
+          "title": "Remove line breaks",
+          "description": "Strip newlines: join lines with a space or nothing, trim blanks.",
+          "url": "https://glunty.com/remove-line-breaks",
+          "ai": false
+        }
+      ]
+    },
+    {
+      "name": "Image and color tools",
+      "slug": "image",
+      "url": "https://glunty.com/tools/image",
+      "tools": [
+        {
+          "title": "Compress image (reduce file size)",
+          "description": "Shrink a JPG, PNG, or WebP in your browser; adjust quality and resize.",
+          "url": "https://glunty.com/compress-image",
+          "ai": false
+        },
+        {
+          "title": "Beautify a screenshot (add a background)",
+          "description": "Put a screenshot on a gradient background with padding, rounded corners, and a shadow.",
+          "url": "https://glunty.com/beautify-screenshot",
+          "ai": false
+        },
+        {
+          "title": "Image to ASCII art",
+          "description": "Adjustable width and density.",
+          "url": "https://glunty.com/image-to-ascii",
+          "ai": false
+        },
+        {
+          "title": "Color palette extractor",
+          "description": "Dominant colors as hex plus CSS variables.",
+          "url": "https://glunty.com/color-palette-extractor",
+          "ai": false
+        },
+        {
+          "title": "Color palette with AI names",
+          "description": "Hex codes + descriptive names.",
+          "url": "https://glunty.com/color-palette-semantic",
+          "ai": true
+        },
+        {
+          "title": "Alt text generator (AI)",
+          "description": "Accessibility-focused alt text from any image.",
+          "url": "https://glunty.com/alt-text-generator",
+          "ai": true
+        },
+        {
+          "title": "Color contrast checker (WCAG)",
+          "description": "WCAG contrast ratio with AA and AAA pass/fail for text and background.",
+          "url": "https://glunty.com/color-contrast-checker",
+          "ai": false
+        },
+        {
+          "title": "CSS gradient generator",
+          "description": "Linear and radial gradients with live preview and copyable CSS.",
+          "url": "https://glunty.com/css-gradient-generator",
+          "ai": false
+        }
+      ]
+    },
+    {
+      "name": "Calculators",
+      "slug": "calculators",
+      "url": "https://glunty.com/tools/calculators",
+      "tools": [
+        {
+          "title": "AI credit budget calculator",
+          "description": "Plan free daily credits for Suno, Kling, Leonardo, and Runway before you run out.",
+          "url": "https://glunty.com/credit-budget-calculator",
+          "ai": false
+        },
+        {
+          "title": "Cron expression to English",
+          "description": "Five-field cron, ranges, lists, named days.",
+          "url": "https://glunty.com/cron-to-english",
+          "ai": false
+        },
+        {
+          "title": "Crontab builder",
+          "description": "Build a cron expression field by field, with live English.",
+          "url": "https://glunty.com/crontab-builder",
+          "ai": false
+        },
+        {
+          "title": "Time zone converter",
+          "description": "Multi-target time conversion.",
+          "url": "https://glunty.com/timezone-converter",
+          "ai": false
+        },
+        {
+          "title": "Wedding cake serving calculator",
+          "description": "Tiers and sizes for any guest count.",
+          "url": "https://glunty.com/wedding-cake-calculator",
+          "ai": false
+        },
+        {
+          "title": "Freelancer rate calculator",
+          "description": "Salary target to hourly rate (estimate).",
+          "url": "https://glunty.com/freelancer-rate-calculator",
+          "ai": false
+        },
+        {
+          "title": "Gas cost for trip",
+          "description": "Distance + MPG + price arithmetic.",
+          "url": "https://glunty.com/gas-cost-trip",
+          "ai": false
+        },
+        {
+          "title": "Pizza per person",
+          "description": "Adjusts for size, hunger, adult/kid mix.",
+          "url": "https://glunty.com/pizza-per-person",
+          "ai": false
+        },
+        {
+          "title": "Image dimensions calculator",
+          "description": "Pixels and physical at any DPI.",
+          "url": "https://glunty.com/image-dimensions-calculator",
+          "ai": false
+        },
+        {
+          "title": "Sleep cycle calculator",
+          "description": "Suggested bedtimes for full 90-min cycles.",
+          "url": "https://glunty.com/sleep-cycle-calculator",
+          "ai": false
+        },
+        {
+          "title": "Project deadline calculator",
+          "description": "Working days + US federal holidays.",
+          "url": "https://glunty.com/project-deadline-calculator",
+          "ai": false
+        },
+        {
+          "title": "Percentage calculator",
+          "description": "Percent of a number, part-of-whole, and percent change.",
+          "url": "https://glunty.com/percentage-calculator",
+          "ai": false
+        },
+        {
+          "title": "Tip calculator",
+          "description": "Tip amount, total, and per-person split for any bill.",
+          "url": "https://glunty.com/tip-calculator",
+          "ai": false
+        },
+        {
+          "title": "Discount and sale price calculator",
+          "description": "Sale price and savings from a percent off; stack discounts, add tax.",
+          "url": "https://glunty.com/discount-calculator",
+          "ai": false
+        },
+        {
+          "title": "BMI calculator (metric + imperial)",
+          "description": "Body mass index from kg/cm or pounds and feet/inches, with category.",
+          "url": "https://glunty.com/bmi-calculator",
+          "ai": false
+        },
+        {
+          "title": "Child height predictor",
+          "description": "Estimate a child adult height from both parents heights (mid-parental method).",
+          "url": "https://glunty.com/child-height-predictor",
+          "ai": false
+        },
+        {
+          "title": "Age calculator",
+          "description": "Exact age in years, months, days, plus total days and next birthday.",
+          "url": "https://glunty.com/age-calculator",
+          "ai": false
+        },
+        {
+          "title": "Date difference calculator",
+          "description": "Days, weeks, hours, business days, and a full breakdown.",
+          "url": "https://glunty.com/date-difference-calculator",
+          "ai": false
+        },
+        {
+          "title": "Countdown timer (days until any date)",
+          "description": "Live countdown to any date; name it, share it by link, or embed it.",
+          "url": "https://glunty.com/countdown-timer",
+          "ai": false
+        },
+        {
+          "title": "Loan calculator (monthly payment)",
+          "description": "Monthly payment, total interest, and cost from amount, APR, and term.",
+          "url": "https://glunty.com/loan-calculator",
+          "ai": false
+        },
+        {
+          "title": "Sales tax calculator",
+          "description": "Add tax to a price, or reverse it out of a tax-inclusive total.",
+          "url": "https://glunty.com/sales-tax-calculator",
+          "ai": false
+        },
+        {
+          "title": "Compound interest calculator",
+          "description": "Grow a principal with interest and optional monthly contributions.",
+          "url": "https://glunty.com/compound-interest-calculator",
+          "ai": false
+        },
+        {
+          "title": "Hours calculator (duration + pay)",
+          "description": "Hours, minutes, and decimal time between two times.",
+          "url": "https://glunty.com/hours-calculator",
+          "ai": false
+        },
+        {
+          "title": "Aspect ratio calculator",
+          "description": "Simplify a resolution to a ratio, or solve a missing width or height.",
+          "url": "https://glunty.com/aspect-ratio-calculator",
+          "ai": false
+        },
+        {
+          "title": "GPA calculator (4.0 scale)",
+          "description": "Weighted GPA from letter grades and credit hours on the 4.0 scale.",
+          "url": "https://glunty.com/gpa-calculator",
+          "ai": false
+        },
+        {
+          "title": "Statistics calculator",
+          "description": "Mean, median, mode, range, variance, and standard deviation, live.",
+          "url": "https://glunty.com/statistics-calculator",
+          "ai": false
+        },
+        {
+          "title": "Fraction to decimal converter",
+          "description": "Convert a fraction to a decimal, or a decimal to its simplest fraction.",
+          "url": "https://glunty.com/fraction-to-decimal",
+          "ai": false
+        },
+        {
+          "title": "Cron next run times",
+          "description": "Preview the next run times for a 5-field cron expression.",
+          "url": "https://glunty.com/cron-next-run",
+          "ai": false
+        },
+        {
+          "title": "Running pace calculator",
+          "description": "Solve pace, time, or distance from any two; speed and race times.",
+          "url": "https://glunty.com/pace-calculator",
+          "ai": false
+        }
+      ]
+    },
+    {
+      "name": "AI-augmented",
+      "slug": "ai",
+      "url": "https://glunty.com/tools/ai",
+      "tools": [
+        {
+          "title": "Regex to English explainer",
+          "description": "Plain-English breakdown of any regex.",
+          "url": "https://glunty.com/regex-explainer",
+          "ai": true
+        },
+        {
+          "title": "Code snippet explainer",
+          "description": "Walkthrough for any language.",
+          "url": "https://glunty.com/code-explainer",
+          "ai": true
+        },
+        {
+          "title": "SQL query explainer",
+          "description": "Clause-by-clause walkthrough.",
+          "url": "https://glunty.com/sql-explainer",
+          "ai": true
+        },
+        {
+          "title": "Bash command explainer",
+          "description": "Token-by-token shell breakdown.",
+          "url": "https://glunty.com/bash-explainer",
+          "ai": true
+        },
+        {
+          "title": "Excel/Sheets formula explainer",
+          "description": "Function-by-function explanation.",
+          "url": "https://glunty.com/excel-formula-explainer",
+          "ai": true
+        },
+        {
+          "title": "Improve my LLM prompt",
+          "description": "Sharpen a vague prompt.",
+          "url": "https://glunty.com/improve-prompt",
+          "ai": true
+        },
+        {
+          "title": "Email tone rewriter",
+          "description": "Rewrite in formal, friendly, or firm tone.",
+          "url": "https://glunty.com/email-tone-rewriter",
+          "ai": true
+        },
+        {
+          "title": "Resume bullet sharpener",
+          "description": "Rephrase only; never fabricates.",
+          "url": "https://glunty.com/resume-sharpener",
+          "ai": true
+        }
+      ]
+    },
+    {
+      "name": "Reference",
+      "slug": "reference",
+      "url": "https://glunty.com/tools/reference",
+      "tools": [
+        {
+          "title": "HTTP status code reference",
+          "description": "Search every standard HTTP status code by number or name.",
+          "url": "https://glunty.com/http-status-codes",
+          "ai": false
+        },
+        {
+          "title": "MIME type reference and lookup",
+          "description": "Look up media types by MIME string or file extension.",
+          "url": "https://glunty.com/mime-types",
+          "ai": false
+        },
+        {
+          "title": "ASCII table (0-127)",
+          "description": "All 128 ASCII codes: decimal, hex, octal, binary, names.",
+          "url": "https://glunty.com/ascii-table",
+          "ai": false
+        },
+        {
+          "title": "JavaScript keycode tester",
+          "description": "Press any key to see event.key, event.code, and keyCode.",
+          "url": "https://glunty.com/keycode-info",
+          "ai": false
+        },
+        {
+          "title": "chmod permission calculator",
+          "description": "Toggle rwx bits to get octal (755) and symbolic form.",
+          "url": "https://glunty.com/chmod-calculator",
+          "ai": false
+        },
+        {
+          "title": "Emoji picker (copy and paste)",
+          "description": "Search 450+ emoji by name, click to copy and paste.",
+          "url": "https://glunty.com/emoji-picker",
+          "ai": false
+        },
+        {
+          "title": "Regex cheat sheet",
+          "description": "Searchable regex reference: tokens, quantifiers, and ready-made patterns.",
+          "url": "https://glunty.com/regex-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Git command cheat sheet",
+          "description": "Searchable reference of common git commands and what each one does.",
+          "url": "https://glunty.com/git-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Bash cheat sheet",
+          "description": "Searchable reference of common bash shell commands and syntax.",
+          "url": "https://glunty.com/bash-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "SQL cheat sheet",
+          "description": "Searchable standard SQL syntax reference, filter by category.",
+          "url": "https://glunty.com/sql-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Crontab cheat sheet",
+          "description": "Searchable cron syntax and schedule examples.",
+          "url": "https://glunty.com/crontab-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Markdown cheat sheet",
+          "description": "Searchable CommonMark and GitHub Flavored Markdown syntax reference.",
+          "url": "https://glunty.com/markdown-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Docker cheat sheet",
+          "description": "Searchable Docker CLI and Dockerfile command reference.",
+          "url": "https://glunty.com/docker-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "CSS Flexbox cheat sheet",
+          "description": "Searchable CSS flexbox property reference with layout recipes.",
+          "url": "https://glunty.com/flexbox-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "JavaScript array methods",
+          "description": "Searchable reference of JavaScript array methods.",
+          "url": "https://glunty.com/javascript-array-methods",
+          "ai": false
+        },
+        {
+          "title": "HTTP headers reference",
+          "description": "Searchable list of HTTP request, response, and security headers.",
+          "url": "https://glunty.com/http-headers",
+          "ai": false
+        },
+        {
+          "title": "curl command cheat sheet",
+          "description": "Searchable curl command reference with what each flag does.",
+          "url": "https://glunty.com/curl-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Vim cheat sheet",
+          "description": "Searchable Vim keystroke reference that runs in your browser.",
+          "url": "https://glunty.com/vim-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "CSS Grid cheat sheet",
+          "description": "Searchable CSS Grid properties, values, and layout recipes.",
+          "url": "https://glunty.com/css-grid-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "kubectl cheat sheet",
+          "description": "Searchable Kubernetes kubectl command reference.",
+          "url": "https://glunty.com/kubectl-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "tmux cheat sheet",
+          "description": "Searchable tmux keybinding and command reference.",
+          "url": "https://glunty.com/tmux-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "PostgreSQL cheat sheet",
+          "description": "Searchable PostgreSQL reference: psql, queries, JSONB, and admin.",
+          "url": "https://glunty.com/postgres-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "npm cheat sheet",
+          "description": "Searchable npm CLI command reference.",
+          "url": "https://glunty.com/npm-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "ffmpeg cheat sheet",
+          "description": "Searchable ffmpeg command reference for audio and video.",
+          "url": "https://glunty.com/ffmpeg-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "SSH cheat sheet",
+          "description": "Searchable SSH reference: keys, config, tunnels, and file transfers.",
+          "url": "https://glunty.com/ssh-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Common ports reference",
+          "description": "Search well-known TCP and UDP ports by number, service, or protocol.",
+          "url": "https://glunty.com/common-ports",
+          "ai": false
+        },
+        {
+          "title": "Python cheat sheet",
+          "description": "Searchable Python 3 syntax reference that runs in your browser.",
+          "url": "https://glunty.com/python-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "sed and awk cheat sheet",
+          "description": "Searchable sed and awk one-liner reference.",
+          "url": "https://glunty.com/sed-awk-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "PowerShell cheat sheet",
+          "description": "Searchable PowerShell cmdlet and syntax reference.",
+          "url": "https://glunty.com/powershell-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "TypeScript utility types",
+          "description": "Searchable reference of TypeScript utility types like Partial and Pick.",
+          "url": "https://glunty.com/typescript-utility-types",
+          "ai": false
+        },
+        {
+          "title": "Redis commands cheat sheet",
+          "description": "Searchable reference of common Redis commands.",
+          "url": "https://glunty.com/redis-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "YAML cheat sheet",
+          "description": "Searchable YAML syntax reference that runs in your browser.",
+          "url": "https://glunty.com/yaml-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "grep cheat sheet",
+          "description": "Searchable grep command cheat sheet.",
+          "url": "https://glunty.com/grep-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "CSS units reference",
+          "description": "Searchable reference of every CSS unit and what each one does.",
+          "url": "https://glunty.com/css-units-reference",
+          "ai": false
+        },
+        {
+          "title": "Go cheat sheet",
+          "description": "Searchable Go language syntax reference that runs in your browser.",
+          "url": "https://glunty.com/go-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Rust cheat sheet",
+          "description": "Searchable Rust syntax, ownership, and error handling reference.",
+          "url": "https://glunty.com/rust-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Docker Compose cheat sheet",
+          "description": "Searchable Docker Compose CLI and compose-file key reference.",
+          "url": "https://glunty.com/docker-compose-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Makefile cheat sheet",
+          "description": "Search GNU make rules, variables, and functions in your browser.",
+          "url": "https://glunty.com/makefile-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "JSON Schema cheat sheet",
+          "description": "Searchable JSON Schema keyword reference.",
+          "url": "https://glunty.com/json-schema-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "find command cheat sheet",
+          "description": "Searchable Linux find command reference that runs in your browser.",
+          "url": "https://glunty.com/find-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Emmet cheat sheet",
+          "description": "Search Emmet HTML and CSS abbreviations and what they expand to.",
+          "url": "https://glunty.com/emmet-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Nginx config cheat sheet",
+          "description": "Searchable nginx config directive reference with plain-English notes.",
+          "url": "https://glunty.com/nginx-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Java cheat sheet",
+          "description": "Searchable Java syntax reference with plain explanations.",
+          "url": "https://glunty.com/java-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "PHP cheat sheet",
+          "description": "Searchable PHP syntax cheat sheet: arrays, strings, control flow, OOP.",
+          "url": "https://glunty.com/php-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "C# cheat sheet",
+          "description": "Searchable C# syntax reference: types, LINQ, records, async.",
+          "url": "https://glunty.com/csharp-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Sass and SCSS cheat sheet",
+          "description": "Searchable Sass and SCSS syntax reference.",
+          "url": "https://glunty.com/sass-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "GraphQL cheat sheet",
+          "description": "Searchable GraphQL schema and query syntax reference.",
+          "url": "https://glunty.com/graphql-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "MongoDB cheat sheet",
+          "description": "Searchable mongosh and query API command reference.",
+          "url": "https://glunty.com/mongodb-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Terraform cheat sheet",
+          "description": "Searchable Terraform CLI and HCL reference.",
+          "url": "https://glunty.com/terraform-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "React hooks cheat sheet",
+          "description": "Searchable list of React hooks with plain-English notes.",
+          "url": "https://glunty.com/react-hooks-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "C++ cheat sheet",
+          "description": "Searchable modern C++ syntax reference.",
+          "url": "https://glunty.com/cpp-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Ruby cheat sheet",
+          "description": "Searchable Ruby syntax reference that runs in your browser.",
+          "url": "https://glunty.com/ruby-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Kotlin cheat sheet",
+          "description": "Searchable Kotlin reference: null safety, collections, classes.",
+          "url": "https://glunty.com/kotlin-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Swift cheat sheet",
+          "description": "Searchable Swift syntax reference that runs in your browser.",
+          "url": "https://glunty.com/swift-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "DNS records reference",
+          "description": "Searchable reference of DNS record types and what each one does.",
+          "url": "https://glunty.com/dns-records",
+          "ai": false
+        },
+        {
+          "title": "HTML elements reference",
+          "description": "Searchable reference of HTML elements by tag name and purpose.",
+          "url": "https://glunty.com/html-elements",
+          "ai": false
+        },
+        {
+          "title": "HTTP methods reference",
+          "description": "Searchable HTTP methods with safe, idempotent, and REST notes.",
+          "url": "https://glunty.com/http-methods",
+          "ai": false
+        },
+        {
+          "title": "Apache htaccess cheat sheet",
+          "description": "Searchable Apache htaccess directive reference.",
+          "url": "https://glunty.com/htaccess-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "JavaScript cheat sheet",
+          "description": "Searchable JavaScript syntax reference that runs in your browser.",
+          "url": "https://glunty.com/javascript-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "TypeScript cheat sheet",
+          "description": "Searchable TypeScript syntax reference that runs in your browser.",
+          "url": "https://glunty.com/typescript-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "MySQL cheat sheet",
+          "description": "Searchable MySQL 8 command reference with plain-English notes.",
+          "url": "https://glunty.com/mysql-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "systemd cheat sheet",
+          "description": "Searchable systemctl, journalctl, and unit file reference.",
+          "url": "https://glunty.com/systemd-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Ansible cheat sheet",
+          "description": "Search Ansible commands, playbook keys, modules, and Jinja vars.",
+          "url": "https://glunty.com/ansible-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "jq JSON cheat sheet",
+          "description": "Searchable jq filter reference that runs in your browser.",
+          "url": "https://glunty.com/jq-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "CIDR and subnetting cheat sheet",
+          "description": "Searchable CIDR, subnet mask, IP range, and IPv6 reference.",
+          "url": "https://glunty.com/subnet-cheatsheet",
+          "ai": false
+        },
+        {
+          "title": "Emacs cheat sheet",
+          "description": "Search GNU Emacs keyboard shortcuts in a fast client-side cheat sheet.",
+          "url": "https://glunty.com/emacs-cheatsheet",
+          "ai": false
+        }
+      ]
+    }
+  ]
+}

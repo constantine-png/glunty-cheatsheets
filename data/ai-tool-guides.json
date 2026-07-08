@@ -1,0 +1,2003 @@
+{
+  "source": "https://glunty.com",
+  "count": 15,
+  "guides": [
+    {
+      "tool": "Midjourney",
+      "category": "AI image",
+      "title": "Midjourney Cheat Sheet - Parameters and Prompts",
+      "description": "A searchable Midjourney cheat sheet: core parameters like --ar, --sref, --cref, --stylize, --chaos, and --no, each with what it does and an example. Free.",
+      "url": "https://glunty.com/ai-tools/midjourney-cheatsheet",
+      "lastVerified": "2026-07-06",
+      "facts": [],
+      "sections": [
+        {
+          "name": "Omni Reference and character (V7)",
+          "rows": [
+            {
+              "syntax": "--oref URL",
+              "meaning": "Omni Reference (V7): put a specific person or object from a reference image into the scene. A text prompt is still required, and it costs about 2x the usual GPU time.",
+              "example": "a knight in a throne room --oref https://example.com/face.png"
+            },
+            {
+              "syntax": "--ow 100",
+              "meaning": "Omni weight, 1 to 1000 (default 100). Higher forces a closer match. Keep it under about 400 unless you also raise --stylize.",
+              "example": "the same man, now smiling --oref URL --ow 200"
+            }
+          ]
+        },
+        {
+          "name": "Aspect and framing",
+          "rows": [
+            {
+              "syntax": "--ar 16:9",
+              "meaning": "Aspect ratio as width:height. Common values are 1:1, 3:2, 16:9, and 9:16.",
+              "example": "a city skyline at dusk --ar 16:9"
+            },
+            {
+              "syntax": "--ar 9:16",
+              "meaning": "Tall/portrait framing, good for phone wallpapers and vertical video.",
+              "example": "a waterfall in a forest --ar 9:16"
+            }
+          ]
+        },
+        {
+          "name": "Style and variation",
+          "rows": [
+            {
+              "syntax": "--stylize 100",
+              "meaning": "How strongly the default aesthetic is applied. Range 0 to 1000; higher is more stylized, lower is more literal.",
+              "example": "product photo of a watch --stylize 50"
+            },
+            {
+              "syntax": "--chaos 30",
+              "meaning": "How varied the four results are. Range 0 to 100; higher gives more different, surprising options.",
+              "example": "abstract poster --chaos 40"
+            },
+            {
+              "syntax": "--weird 250",
+              "meaning": "Pushes toward unusual, offbeat aesthetics. Range 0 to 3000; use in small amounts.",
+              "example": "a teapot creature --weird 250"
+            },
+            {
+              "syntax": "--style raw",
+              "meaning": "Reduces the default beautification for more literal, photographic results.",
+              "example": "street photo, overcast --style raw"
+            }
+          ]
+        },
+        {
+          "name": "References (style and character)",
+          "rows": [
+            {
+              "syntax": "--sref URL",
+              "meaning": "Style reference: match the look of the image at that URL without copying its content.",
+              "example": "a fox --sref https://example.com/style.png"
+            },
+            {
+              "syntax": "--sw 100",
+              "meaning": "Style weight for --sref. Higher follows the reference style more closely.",
+              "example": "a fox --sref URL --sw 300"
+            },
+            {
+              "syntax": "--cref URL",
+              "meaning": "Character reference: keep the same character across images.",
+              "example": "the same girl reading --cref https://example.com/char.png"
+            },
+            {
+              "syntax": "--cw 100",
+              "meaning": "Character weight for --cref. Lower keeps the face but changes clothing/hair more freely.",
+              "example": "the same girl --cref URL --cw 30"
+            }
+          ]
+        },
+        {
+          "name": "Control and output",
+          "rows": [
+            {
+              "syntax": "--no text",
+              "meaning": "Negative prompt: exclude something. The reliable way to remove an element.",
+              "example": "a busy market --no people"
+            },
+            {
+              "syntax": "--seed 12345",
+              "meaning": "Sets the starting noise so a result is reproducible. Reuse a seed for consistent variations.",
+              "example": "a red car --seed 12345"
+            },
+            {
+              "syntax": "--tile",
+              "meaning": "Makes a seamless, repeating pattern (good for textures and backgrounds).",
+              "example": "floral pattern --tile"
+            },
+            {
+              "syntax": "--q 1",
+              "meaning": "Quality / render time. Lower (0.25, 0.5) is faster and cheaper; 1 is the default.",
+              "example": "quick concept sketch --q 0.5"
+            },
+            {
+              "syntax": "--stop 80",
+              "meaning": "Stop the job early at a percent (10 to 100) for a softer, less finished look.",
+              "example": "watercolor bird --stop 85"
+            },
+            {
+              "syntax": "--repeat 4",
+              "meaning": "Run the same prompt several times at once to get more options.",
+              "example": "logo ideas --repeat 4"
+            }
+          ]
+        },
+        {
+          "name": "Prompt syntax",
+          "rows": [
+            {
+              "syntax": "word::2 word",
+              "meaning": "Multi-prompt weighting. The number after :: sets how much a part matters.",
+              "example": "space::2 station::1"
+            },
+            {
+              "syntax": "image URL first",
+              "meaning": "Put an image URL at the START of the prompt to use it as an image prompt.",
+              "example": "https://example.com/ref.png a knight"
+            },
+            {
+              "syntax": "/describe",
+              "meaning": "Upload an image and Midjourney suggests prompts that would produce something similar.",
+              "example": "/describe (then upload an image)"
+            },
+            {
+              "syntax": "/blend",
+              "meaning": "Blend two to five uploaded images into one, no text prompt needed.",
+              "example": "/blend (then upload images)"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Match the platform with --ar",
+          "body": "Use 9:16 for reels and stories, 16:9 for slides and thumbnails, and 1:1 for a feed post. Setting the aspect ratio up front beats cropping later."
+        },
+        {
+          "title": "Use --no instead of writing \"without\"",
+          "body": "Saying \"no text\" or \"without a hat\" inside the prompt often adds the thing you did not want. Put it after --no instead: --no text, --no hat."
+        },
+        {
+          "title": "Hold a look with --sref",
+          "body": "Paste one --sref image URL across a whole set to keep a consistent style, then dial it with --sw. Great for a themed batch of posts."
+        },
+        {
+          "title": "Reproduce and iterate with --seed",
+          "body": "Grab the seed from a result you liked, then reuse --seed with small prompt tweaks to get controlled variations instead of random ones."
+        },
+        {
+          "title": "Reverse-engineer a look with /describe",
+          "body": "Not sure how to describe a style you found? Upload the image to /describe and Midjourney hands you prompt language to start from."
+        }
+      ],
+      "faqs": []
+    },
+    {
+      "tool": "Suno",
+      "category": "AI music",
+      "title": "Suno AI Tips and Prompt Cheat Sheet (Free)",
+      "description": "A searchable Suno cheat sheet: section tags, vocal delivery cues, the 5-part style formula, and hacks to stop wasting your daily credits. Free, copy-paste.",
+      "url": "https://glunty.com/ai-tools/suno-tips",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Free tier",
+          "value": "About 50 credits that renew daily, roughly 10 songs. No stem separation on free; that is Pro or Premier only. Verify current pricing, it changes."
+        },
+        {
+          "fact": "Latest model",
+          "value": "v5.5 with Voices, Custom Models, and Studio on paid plans, plus a rich free model."
+        },
+        {
+          "fact": "Style field",
+          "value": "Up to roughly 1000 characters on newer models."
+        },
+        {
+          "fact": "Lyrics field",
+          "value": "Up to about 5000 characters on newer models."
+        },
+        {
+          "fact": "Commercial rights",
+          "value": "Included on paid (Pro or Premier) plans."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Song structure tags",
+          "rows": [
+            {
+              "syntax": "[Verse]",
+              "meaning": "A verse section. Numbered verses like [Verse 1] and [Verse 2] can get different melodies.",
+              "example": "[Verse 1] then 4 to 8 lines"
+            },
+            {
+              "syntax": "[Chorus]",
+              "meaning": "The hook, the highest-energy part. Keep it short.",
+              "example": "[Chorus] 2 to 4 lines"
+            },
+            {
+              "syntax": "[Pre-Chorus]",
+              "meaning": "A build-up right before the chorus.",
+              "example": "[Pre-Chorus] (building intensity)"
+            },
+            {
+              "syntax": "[Bridge]",
+              "meaning": "A contrasting, one-time section, often a new melody or key.",
+              "example": "[Bridge]"
+            },
+            {
+              "syntax": "[Intro]",
+              "meaning": "The opening; can be instrumental and sparse.",
+              "example": "[Intro]"
+            },
+            {
+              "syntax": "[Outro]",
+              "meaning": "A wind-down ending, often a fade.",
+              "example": "[Outro]"
+            },
+            {
+              "syntax": "[Instrumental]",
+              "meaning": "A section with no vocals (also written [Break]).",
+              "example": "[Instrumental] guitar break"
+            },
+            {
+              "syntax": "[Hook]",
+              "meaning": "A short repeated phrase, common in hip-hop and pop.",
+              "example": "[Hook]"
+            }
+          ]
+        },
+        {
+          "name": "Vocal delivery cues (inline)",
+          "rows": [
+            {
+              "syntax": "(whispered)",
+              "meaning": "Soft, whispered delivery for a line.",
+              "example": "(whispered) before the line"
+            },
+            {
+              "syntax": "(belted)",
+              "meaning": "A full-power vocal, good for a chorus.",
+              "example": "(belted)"
+            },
+            {
+              "syntax": "(spoken word)",
+              "meaning": "Spoken or rapped delivery.",
+              "example": "(spoken word)"
+            },
+            {
+              "syntax": "(falsetto)",
+              "meaning": "High register, common in R&B and pop.",
+              "example": "(falsetto)"
+            },
+            {
+              "syntax": "(building intensity)",
+              "meaning": "Tells the arrangement to build.",
+              "example": "use it in a [Pre-Chorus]"
+            }
+          ]
+        },
+        {
+          "name": "Style field",
+          "rows": [
+            {
+              "syntax": "5-part formula",
+              "meaning": "Genre, then mood, then vocal (character and delivery), then 2 to 4 named instruments, then production and BPM.",
+              "example": "see the tips below"
+            },
+            {
+              "syntax": "95 BPM",
+              "meaning": "Anchors the tempo. Always put a BPM in the style field.",
+              "example": "lo-fi 72, R&B 78, pop 118, trap 140"
+            },
+            {
+              "syntax": "instrumental, no vocals",
+              "meaning": "Makes an instrumental track.",
+              "example": "put it in the style field"
+            },
+            {
+              "syntax": "Exclude Styles",
+              "meaning": "Negative styles on paid plans, to remove elements.",
+              "example": "exclude: male vocals"
+            }
+          ]
+        },
+        {
+          "name": "Editing and features",
+          "rows": [
+            {
+              "syntax": "Extend",
+              "meaning": "Continue a song from a timestamp. Test a hook first, then extend only the winners.",
+              "example": "extend a good 30 second clip"
+            },
+            {
+              "syntax": "Persona",
+              "meaning": "Reuse a vocal and style essence across songs (paid).",
+              "example": "save a Persona from a track"
+            },
+            {
+              "syntax": "Cover",
+              "meaning": "Keep the melody, change the style (paid).",
+              "example": "cover a song in a new genre"
+            },
+            {
+              "syntax": "Upload Audio",
+              "meaning": "Use a 6 to 60 second clip as a seed, then extend it.",
+              "example": "hum a melody, then extend"
+            },
+            {
+              "syntax": "Get Stems",
+              "meaning": "Split a track into vocal and instrument stems for a DAW (paid).",
+              "example": "remix the vocal separately"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Use the 5-part style formula",
+          "body": "Build the style field as genre, then mood, then vocal character and delivery, then 2 to 4 named instruments, then production and BPM. Aim for 8 to 15 tags; past 20 the sound gets muddy."
+        },
+        {
+          "title": "Match the mood to the lyrics",
+          "body": "A melancholic style with sad lyrics works; a mismatch like a happy style with dark lyrics gives chaotic output. Keep the two aligned."
+        },
+        {
+          "title": "Describe a sound, never name an artist",
+          "body": "Suno ignores artist names. Describe the sonic fingerprint instead: the BPM, the vocal character, and the production palette."
+        },
+        {
+          "title": "Test before you extend",
+          "body": "Generate a 30 second hook first and only extend the versions you like. This saves your daily credits for the good ideas."
+        },
+        {
+          "title": "Control the vocals with tags plus exclude",
+          "body": "Put [female vocals] in the lyrics and, on a paid plan, exclude male vocals. Section tags plus delivery cues give you real dynamics."
+        },
+        {
+          "title": "Generate 3 to 5 versions",
+          "body": "Output is probabilistic, so variation is the workflow. Make several and pick, rather than expecting one perfect take."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How do I stop wasting my daily Suno credits?",
+          "answer": "Generate a short 30 second hook first to test the melody, and only Extend the versions you actually like. A tight style field of 8 to 15 tags, with the mood matched to the lyrics, also cuts down on regenerations."
+        },
+        {
+          "question": "Why does naming an artist not work in Suno?",
+          "answer": "Suno does not reproduce named artists, so the name is mostly ignored. Describe the sound instead: the BPM, the vocal character and delivery, and the production style. That gives the model something it can use."
+        },
+        {
+          "question": "How do I make an instrumental track?",
+          "answer": "Put \"instrumental, no vocals\" in the style field and use an [Instrumental] section tag in the lyrics area. You can still shape the arrangement with instrument names and a BPM."
+        }
+      ]
+    },
+    {
+      "tool": "Leonardo.Ai",
+      "category": "AI image",
+      "title": "Leonardo.Ai Token Costs and Cheat Sheet",
+      "description": "Learn how Leonardo.Ai tokens are spent per generation and stretch your free daily tokens with this cheat sheet.",
+      "url": "https://glunty.com/ai-tools/leonardo-ai-tips",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Free daily tokens",
+          "value": "About 150 tokens that reset every 24 hours, verify current pricing."
+        },
+        {
+          "fact": "Default image",
+          "value": "1 token for a single 768x768 image on the default pipeline."
+        },
+        {
+          "fact": "4-up batch",
+          "value": "About 4 tokens for a batch of 4 default images, verify current pricing."
+        },
+        {
+          "fact": "Prompt Magic V2",
+          "value": "About 2 tokens per image, verify current pricing."
+        },
+        {
+          "fact": "Alchemy (PMv3 off)",
+          "value": "About 8 tokens for 1 image or 18 for 4, verify current pricing."
+        },
+        {
+          "fact": "Alchemy (PMv3 on)",
+          "value": "About 16 tokens for 1 image or 26 for 4, verify current pricing."
+        },
+        {
+          "fact": "Image guidance",
+          "value": "About 3 to 7 tokens depending on reference count, verify current pricing."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Token costs",
+          "rows": [
+            {
+              "syntax": "Default + 1 image",
+              "meaning": "Exploration and drafts, up to about 150 gens a day.",
+              "example": "1 token"
+            },
+            {
+              "syntax": "Default + 4 images",
+              "meaning": "Compare options fast, still about 37 gens a day.",
+              "example": "4 tokens"
+            },
+            {
+              "syntax": "Elements preset",
+              "meaning": "Add a quick style without Alchemy burn.",
+              "example": "1 token"
+            },
+            {
+              "syntax": "Prompt Magic V2",
+              "meaning": "Better prompt adherence on a budget.",
+              "example": "2 tokens"
+            },
+            {
+              "syntax": "Alchemy",
+              "meaning": "Reserve for a final hero asset only.",
+              "example": "8 to 26 tokens"
+            },
+            {
+              "syntax": "Image guidance x1",
+              "meaning": "Steer output with a single reference image.",
+              "example": "1 token"
+            },
+            {
+              "syntax": "Remove background",
+              "meaning": "Clean product shots and cutouts.",
+              "example": "2 tokens"
+            },
+            {
+              "syntax": "Upscaler",
+              "meaning": "Run after you pick a winner.",
+              "example": "5 to 8 tokens"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "150 tokens, 150 images",
+          "body": "Your daily pool is about 150 images if you stay on the default 1x1 pipeline. Alchemy 4-up can eat that in a handful of gens, so draft cheap."
+        },
+        {
+          "title": "Never start with Alchemy",
+          "body": "Draft your idea on the default model first. Only switch to Alchemy once composition and prompt are locked and you want the final hero asset."
+        },
+        {
+          "title": "Prompt Magic V2 on a budget",
+          "body": "Prompt Magic V2 costs about 2 tokens and often beats Alchemy for prompt adherence. It is the sweet spot when you need accuracy without the burn."
+        },
+        {
+          "title": "Batch 4 to narrow down",
+          "body": "A 4-up batch costs 4x on the default pipeline but saves time when you are choosing between directions. Use it to narrow down, not to explore blindly."
+        },
+        {
+          "title": "Free-tier image guidance",
+          "body": "On the free tier a single reference with image guidance is just 1 token. Premium multi-reference stacking adds up to 3 to 7 tokens fast."
+        },
+        {
+          "title": "Top-up tokens need a sub",
+          "body": "Purchased top-up tokens do not expire, but they only stay usable while you keep an active paid subscription. Do not buy them for a one-off."
+        },
+        {
+          "title": "Consistent game props",
+          "body": "For game assets, combine an Elements style with Image Guidance to hold props and characters consistent across a whole set."
+        },
+        {
+          "title": "Leonardo vs Midjourney",
+          "body": "Leonardo wins on free daily volume and control features. Midjourney wins on pure out-of-the-box aesthetic, so pick per project."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How many images can I make per day for free on Leonardo.Ai?",
+          "answer": "You get about 150 tokens that reset every 24 hours. That is roughly 150 default 1x1 gens, or far fewer if you use Alchemy or 4-up batches. Verify current pricing."
+        },
+        {
+          "question": "What is the cheapest way to test prompts on Leonardo.Ai?",
+          "answer": "Stay on the default model at 1 image per gen, which costs 1 token each. Add Prompt Magic V2 for about 2 tokens only when you need stronger prompt adherence."
+        },
+        {
+          "question": "Do Leonardo.Ai tokens roll over to the next day?",
+          "answer": "Free daily tokens reset every 24 hours and do not stack. Purchased top-up tokens do not expire, but they require an active paid subscription to stay usable."
+        }
+      ]
+    },
+    {
+      "tool": "Kling AI",
+      "category": "AI video",
+      "title": "Kling AI Prompt Syntax and Cheat Sheet",
+      "description": "Master Kling AI prompt syntax, storyboard shots, and elements to make consistent AI video within your free daily credits.",
+      "url": "https://glunty.com/ai-tools/kling-ai-prompts",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Daily credits",
+          "value": "About 66 credits a day, use it or lose it, they do not roll over, verify current pricing."
+        },
+        {
+          "fact": "Free clip length",
+          "value": "About 5 seconds per clip on the free tier."
+        },
+        {
+          "fact": "Free resolution",
+          "value": "Up to 720p with a watermark on the free tier."
+        },
+        {
+          "fact": "Commercial use",
+          "value": "Allowed on paid tiers only."
+        },
+        {
+          "fact": "Kling 3.0 Omni",
+          "value": "Up to 15 seconds, multi-shot, and native audio on paid features."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Prompt syntax",
+          "rows": [
+            {
+              "syntax": "@ElementName",
+              "meaning": "Reference a saved character or object.",
+              "example": "@Boxer A throws a punch"
+            },
+            {
+              "syntax": "Shot 1 (2s):",
+              "meaning": "Define a storyboard shot with a duration for multi-shot narrative."
+            },
+            {
+              "syntax": "Close-up / Mid-shot / Wide shot",
+              "meaning": "Framing vocabulary that sets how tight the camera sits.",
+              "example": "Close-up, face:"
+            },
+            {
+              "syntax": "Cut to",
+              "meaning": "Signal a shot transition.",
+              "example": "Cut to close-up"
+            },
+            {
+              "syntax": "says, \"...\"",
+              "meaning": "Dialogue lines for lip-sync."
+            },
+            {
+              "syntax": "Cinematic, handheld",
+              "meaning": "A camera-feel style tail to set the mood."
+            },
+            {
+              "syntax": "Native Audio On",
+              "meaning": "Built-in sound generation, a paid feature that adds credit cost."
+            },
+            {
+              "syntax": "Start and End frame",
+              "meaning": "Image-to-video anchors that generate motion between two frames."
+            },
+            {
+              "syntax": "Video element (3-8s)",
+              "meaning": "Capture a character and voice by recording a short clip in the app."
+            },
+            {
+              "syntax": "[00:00-00:02]",
+              "meaning": "A timestamp storyboard for fine control, an advanced technique."
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Spend credits on purpose",
+          "body": "You get roughly 66 credits a day and they do not roll over. Plan your experiments up front so you do not waste them on throwaway gens."
+        },
+        {
+          "title": "Know your clip budget",
+          "body": "The free tier is about 3 to 6 clips a day in standard mode, or 1 to 2 in pro mode. Budget shots against that limit before you start."
+        },
+        {
+          "title": "Storyboard first",
+          "body": "Write your prompt as Shot N (Xs): lines with durations that sum to your clip limit, often 15 seconds or less. This forces a clear structure."
+        },
+        {
+          "title": "Lock faces with elements",
+          "body": "Create video elements from 3 to 8 second clips to capture a face and voice, then reuse them so characters stay consistent across shots."
+        },
+        {
+          "title": "@mention every shot",
+          "body": "Reference each element with an @mention in every shot it appears in. Consistency decays if you leave the mention out of a shot."
+        },
+        {
+          "title": "Quote dialogue for lip-sync",
+          "body": "Put spoken lines in quotes with the character name before the line so Kling can drive accurate lip-sync."
+        },
+        {
+          "title": "Accept the free watermark",
+          "body": "Free clips ship at 720p with a watermark. Use them for R and D, not for client deliverables that need a clean, commercial output."
+        },
+        {
+          "title": "Prototype small, then upgrade",
+          "body": "Test prompts at 720p and 5 seconds to iterate cheaply, then upgrade resolution and length only once the prompt is locked."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How many videos can I make for free per day on Kling AI?",
+          "answer": "You get about 66 credits a day, which is roughly 3 to 6 standard clips or 1 to 2 pro clips. Credits do not roll over, so use them the day you get them. Verify current pricing."
+        },
+        {
+          "question": "How do I keep a character consistent across shots in Kling AI?",
+          "answer": "Create a video element from a 3 to 8 second clip to capture the face and voice, then @mention that element in every shot it appears in. Consistency decays if you omit the mention."
+        },
+        {
+          "question": "Does the free Kling AI tier add a watermark?",
+          "answer": "Yes. Free clips render at up to 720p with a watermark and about 5 seconds each. Move to a paid tier for clean, longer, commercial-ready output."
+        }
+      ]
+    },
+    {
+      "tool": "ElevenLabs",
+      "category": "AI voice",
+      "title": "ElevenLabs Tips and Voice Settings Cheat Sheet",
+      "description": "Tune ElevenLabs voice settings for narration or character work with a cheat sheet of stability, similarity, and Voice Design.",
+      "url": "https://glunty.com/ai-tools/elevenlabs-tips",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Free tier",
+          "value": "About 10,000 characters per month, verify current pricing."
+        },
+        {
+          "fact": "What it does",
+          "value": "Realistic text-to-speech, voice cloning, and voice design from a text prompt."
+        },
+        {
+          "fact": "Control",
+          "value": "Multiple output settings control expressiveness and consistency."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Voice settings",
+          "rows": [
+            {
+              "syntax": "Stability",
+              "meaning": "Low is expressive and variable, high is consistent and monotone.",
+              "example": "narration 75-85%"
+            },
+            {
+              "syntax": "Similarity",
+              "meaning": "How close the output stays to the original voice sample.",
+              "example": "medium-high"
+            },
+            {
+              "syntax": "Style exaggeration",
+              "meaning": "Amplifies the speaker style and can overcook the delivery.",
+              "example": "keep modest"
+            },
+            {
+              "syntax": "Speaker boost",
+              "meaning": "A clarity boost that adds slight latency.",
+              "example": "on for clarity"
+            },
+            {
+              "syntax": "Voice Design prompt",
+              "meaning": "Describe age, accent, tone, and pacing in plain text.",
+              "example": "middle-aged British male, warm, measured pace, podcast host"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Dial in narration",
+          "body": "For narration, set stability higher, about 75 to 85 percent, with similarity medium-high for a steady, even read."
+        },
+        {
+          "title": "Loosen up for acting",
+          "body": "For a character or emotional dialogue, drop stability lower, about 30 to 50 percent, so the delivery can vary and feel alive."
+        },
+        {
+          "title": "Clone from clean audio",
+          "body": "To clone a voice, use 1 to 3 minutes of clean audio with no background noise, music, or reverb. Garbage in, garbage out."
+        },
+        {
+          "title": "Write a full Voice Design prompt",
+          "body": "A good Voice Design prompt names the age, accent, tone, and pacing. The more of those you specify, the more predictable the result."
+        },
+        {
+          "title": "Regenerate in chunks",
+          "body": "Split long text at paragraph breaks and regenerate only the sections that sound off, instead of redoing the whole script."
+        },
+        {
+          "title": "Punctuation sets the pace",
+          "body": "Punctuation matters: a comma versus a period changes the pause and pacing. Edit punctuation before you blame the voice."
+        },
+        {
+          "title": "Batch on the free tier",
+          "body": "On the free tier of about 10k characters a month, preview with a short sample first, then batch the full script once it sounds right."
+        },
+        {
+          "title": "Do not max everything",
+          "body": "Pushing every slider high backfires. Similarity at 100 percent with low stability can warble and distort."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why does my ElevenLabs voice sound robotic?",
+          "answer": "Stability is likely too high. High stability makes the read consistent but monotone. Lower it toward the middle and add a little style for more life."
+        },
+        {
+          "question": "How much audio do I need to clone a voice?",
+          "answer": "About 1 to 3 minutes of clean, single-speaker audio with no background noise works well. More is not always better if the quality drops."
+        },
+        {
+          "question": "How do I control pacing and pauses?",
+          "answer": "Use punctuation. Commas create short pauses, periods create longer ones, and line breaks help the model reset. Edit the text before adjusting sliders."
+        }
+      ]
+    },
+    {
+      "tool": "Ideogram",
+      "category": "AI image",
+      "title": "Ideogram Tips and Text-in-Image Cheat Sheet",
+      "description": "Get reliable in-image text from Ideogram with a cheat sheet on quoting words, Magic Prompt, fonts, and JSON prompting.",
+      "url": "https://glunty.com/ai-tools/ideogram-tips",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Best known for",
+          "value": "Spelling text correctly inside images, where most models fail."
+        },
+        {
+          "fact": "Magic Prompt",
+          "value": "Expands sparse prompts into fuller descriptions for you."
+        },
+        {
+          "fact": "Version 4.0",
+          "value": "Supports JSON prompting for precise, pixel-level text placement."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Text and typography",
+          "rows": [
+            {
+              "syntax": "Quoted text",
+              "meaning": "Put the exact words in \"quotes\" so the model renders them verbatim.",
+              "example": "poster with text that reads: \"Hello\""
+            },
+            {
+              "syntax": "Position early",
+              "meaning": "Mention the text near the start of the prompt for better spelling."
+            },
+            {
+              "syntax": "Short phrases",
+              "meaning": "Long text means more errors; use 2 to 5 words for logos."
+            },
+            {
+              "syntax": "Describe placement",
+              "meaning": "Say where the words should sit in the frame.",
+              "example": "at the bottom of the image"
+            },
+            {
+              "syntax": "Font style words",
+              "meaning": "No font names; describe the look instead.",
+              "example": "bold sans-serif or retro script"
+            },
+            {
+              "syntax": "Magic Prompt ON",
+              "meaning": "Expands sparse prompts and is good for ideation."
+            },
+            {
+              "syntax": "Magic Prompt OFF",
+              "meaning": "Use when you need a precise layout or exact words."
+            },
+            {
+              "syntax": "JSON prompting (4.0)",
+              "meaning": "Bounding boxes for pixel-precise text placement."
+            },
+            {
+              "syntax": "Editor and remix",
+              "meaning": "Fix spelling without redoing the whole scene."
+            },
+            {
+              "syntax": "Reduce scene complexity",
+              "meaning": "A busy scene makes worse text; use a simple background for posters."
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Toggle Magic Prompt on purpose",
+          "body": "Turn Magic Prompt ON for blank-page ideas and OFF when you need exact words or a precise layout you already have in mind."
+        },
+        {
+          "title": "Remix the image, fix text in Editor",
+          "body": "Use Remix to change the image, not the text. Fix the wording in the Editor first at high image strength, then remix the scene."
+        },
+        {
+          "title": "Stick to English",
+          "body": "Use English for reliable spelling. Non-Latin scripts are unreliable and often come out garbled."
+        },
+        {
+          "title": "Anchor logos with context",
+          "body": "For a logo, give a short brand name plus an object context like \"on the side of a crate\" so the text has somewhere to live."
+        },
+        {
+          "title": "Learn JSON for layouts",
+          "body": "For multi-line or multi-block layouts, learn the Ideogram 4.0 JSON bounding-box syntax to control exactly where each line lands."
+        },
+        {
+          "title": "Do not set full documents",
+          "body": "Do not generate full documents. Use titles and short blocks only, then set long copy in Figma or Canva where you control the type."
+        },
+        {
+          "title": "Keep font tags optional",
+          "body": "Typography style tags are optional. A clear full sentence describing the mood is often enough to steer the look."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is Ideogram misspelling my text?",
+          "answer": "Usually the phrase is too long or buried late in the prompt. Put the exact words in quotes, keep them to a few words, and mention them early."
+        },
+        {
+          "question": "How do I place text exactly where I want it?",
+          "answer": "Describe the position in plain words like \"at the bottom\" for simple cases, or use the Ideogram 4.0 JSON bounding-box syntax for pixel-level control."
+        },
+        {
+          "question": "Should I leave Magic Prompt on?",
+          "answer": "Leave it ON when you want the model to expand a rough idea, and turn it OFF when you need exact words or a specific layout to stay untouched."
+        }
+      ]
+    },
+    {
+      "tool": "Cursor",
+      "category": "AI coding",
+      "title": "Cursor Rules Tips and Cheat Sheet",
+      "description": "Steer Cursor with rule files and @ mentions: a cheat sheet for .mdc rules, AGENTS.md, globs, and rule precedence.",
+      "url": "https://glunty.com/ai-tools/cursor-tips",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "What it is",
+          "value": "An AI-native code editor built for agentic, multi-file edits."
+        },
+        {
+          "fact": "How to steer it",
+          "value": "Rule files plus @ mentions that pull specific files into context."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Rules and context",
+          "rows": [
+            {
+              "syntax": ".cursor/rules/*.mdc",
+              "meaning": "Project rules with frontmatter.",
+              "example": "alwaysApply: true"
+            },
+            {
+              "syntax": "AGENTS.md",
+              "meaning": "Simple markdown instructions in the root or nested dirs."
+            },
+            {
+              "syntax": "@filename",
+              "meaning": "Include a file in context.",
+              "example": "@utils.ts"
+            },
+            {
+              "syntax": "@my-rule",
+              "meaning": "Manually invoke a rule in Agent chat."
+            },
+            {
+              "syntax": "alwaysApply: true",
+              "meaning": "Apply the rule every session, for project conventions."
+            },
+            {
+              "syntax": "globs: **/*.tsx",
+              "meaning": "Auto-attach a rule by file pattern, for React rules."
+            },
+            {
+              "syntax": "description:",
+              "meaning": "The Agent picks the rule when it is relevant."
+            },
+            {
+              "syntax": "/create-rule",
+              "meaning": "A chat command to generate a rule."
+            },
+            {
+              "syntax": "User Rules",
+              "meaning": "Global tone and style, in Customize then Rules."
+            },
+            {
+              "syntax": "Team Rules",
+              "meaning": "Dashboard-enforced, for teams."
+            },
+            {
+              "syntax": "Composer / Agent",
+              "meaning": "Multi-file edits; Tab completion is not affected by rules."
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Keep rules small",
+          "body": "Keep a rule under about 500 lines and split it into composable .mdc files so the Agent can load only what it needs."
+        },
+        {
+          "title": "Reference, do not paste",
+          "body": "Reference files with @, like @utils.ts, instead of pasting the whole codebase into a rule."
+        },
+        {
+          "title": "Nest files in monorepos",
+          "body": "Use a nested AGENTS.md, like frontend/AGENTS.md, so each part of a monorepo gets its own instructions."
+        },
+        {
+          "title": "Know the precedence",
+          "body": "Precedence runs Team, then Project, then User, so a team rule wins over your personal one."
+        },
+        {
+          "title": "It must be .mdc",
+          "body": "A plain .md file inside .cursor/rules is ignored; it must be .mdc, or put the instructions in AGENTS.md."
+        },
+        {
+          "title": "User Rules skip inline edit",
+          "body": "User Rules do not apply to the Cmd+K inline edit, only to Agent chat."
+        },
+        {
+          "title": "Add rules on repeat mistakes",
+          "body": "Start minimal and add a rule when the Agent repeats the same mistake, then scope it with a glob like all .tsx files under src."
+        },
+        {
+          "title": "Commit rules to git",
+          "body": "Check your rules into git so the team learns from failures, and import shared rules from GitHub as a Remote Rule in Customize."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are Cursor rules the same as AGENTS.md?",
+          "answer": "No. AGENTS.md is plain markdown instructions, while .cursor/rules .mdc files add frontmatter like globs and alwaysApply for finer control over when a rule loads."
+        },
+        {
+          "question": "Why is my Cursor rule being ignored?",
+          "answer": "The most common cause is a plain .md file inside .cursor/rules; rules must use the .mdc extension, or you can move the instructions into AGENTS.md."
+        },
+        {
+          "question": "Do rules change Tab autocomplete?",
+          "answer": "No. Rules steer Composer and Agent chat, not Tab completion, and User Rules do not apply to the Cmd+K inline edit."
+        }
+      ]
+    },
+    {
+      "tool": "NotebookLM",
+      "category": "AI research",
+      "title": "NotebookLM Tips and Audio Overview Guide",
+      "description": "Get better NotebookLM answers and podcasts: a cheat sheet for source filters, the Customize Audio Overview brief, and Gemini.",
+      "url": "https://glunty.com/ai-tools/notebooklm-tips",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "What it is",
+          "value": "A Google research tool that answers only from the sources you add."
+        },
+        {
+          "fact": "Audio Overview",
+          "value": "Turns your sources into a podcast you can listen to."
+        },
+        {
+          "fact": "Price",
+          "value": "Free."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Features",
+          "rows": [
+            {
+              "syntax": "Sources checkbox",
+              "meaning": "A per-prompt source filter.",
+              "example": "Uncheck irrelevant docs to narrow an answer."
+            },
+            {
+              "syntax": "Customize chat",
+              "meaning": "Role, audience, and format sliders.",
+              "example": "explain to a high-school level"
+            },
+            {
+              "syntax": "Customize Audio Overview",
+              "meaning": "A pre-generation podcast brief.",
+              "example": "Never leave it blank."
+            },
+            {
+              "syntax": "Deep Dive and Join",
+              "meaning": "An interactive podcast.",
+              "example": "Ask follow-ups mid-episode."
+            },
+            {
+              "syntax": "Search the web",
+              "meaning": "Auto-find sources to add."
+            },
+            {
+              "syntax": "Source guide",
+              "meaning": "An AI summary per doc.",
+              "example": "Pick sources before querying."
+            },
+            {
+              "syntax": "Google Drive import",
+              "meaning": "Search your Drive as sources."
+            },
+            {
+              "syntax": "Slide deck",
+              "meaning": "A presentation built from your sources.",
+              "example": "Upload a template as a style reference."
+            },
+            {
+              "syntax": "Public link",
+              "meaning": "Share a read-only notebook."
+            },
+            {
+              "syntax": "Gemini integration",
+              "meaning": "Import a notebook into Gemini for cross-tool analysis."
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Customize is the quality lever",
+          "body": "The Audio Overview Customize field is the biggest quality lever; the default is generic, so never leave it blank."
+        },
+        {
+          "title": "Write for a non-expert",
+          "body": "Give an audience prompt like \"explain to someone with no background, no jargon.\""
+        },
+        {
+          "title": "Ask for a narrative arc",
+          "body": "Ask for a shape: start with the problem, build in the middle, and end with steps I can do tomorrow."
+        },
+        {
+          "title": "Force a debate",
+          "body": "Use a debate prompt, an optimist host versus a devil's advocate, to kill AI agreeableness."
+        },
+        {
+          "title": "Prep before you Join",
+          "body": "For interactive mode, prep a few simple questions before you Join the episode."
+        },
+        {
+          "title": "Turn a prompt into a source",
+          "body": "Put a complex prompt in a Google Doc, add it as a source, and reference it by filename."
+        },
+        {
+          "title": "One source for a deep dive",
+          "body": "For a focused deep dive, uncheck all sources but one before you generate."
+        },
+        {
+          "title": "Mind order and reuse",
+          "body": "Upload foundational docs first and commentary last, reuse a style template for slide decks, and use the Gemini integration for multi-notebook analysis without switching tabs."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does NotebookLM make things up?",
+          "answer": "It is grounded in the sources you add and cites them, so it avoids outside facts; if an answer is not in your sources it will usually tell you."
+        },
+        {
+          "question": "Is NotebookLM free to use?",
+          "answer": "Yes, the core research tool and Audio Overview are free; you just add your own sources."
+        },
+        {
+          "question": "Can I control the Audio Overview focus and voices?",
+          "answer": "Yes. Use Customize Audio Overview before generating to set the audience, focus, and format, and you can Join a Deep Dive to steer it live."
+        }
+      ]
+    },
+    {
+      "tool": "ChatGPT",
+      "category": "AI text",
+      "title": "ChatGPT Hacks and Power User Setup Guide",
+      "description": "Master ChatGPT with Custom Instructions, Projects, custom GPTs, and Deep Research for faster results.",
+      "url": "https://glunty.com/ai-tools/chatgpt-hacks",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Maker",
+          "value": "OpenAI."
+        },
+        {
+          "fact": "Best for",
+          "value": "An all-in-one assistant with image generation, web browsing, and file tools."
+        },
+        {
+          "fact": "Power features",
+          "value": "Custom Instructions, Projects, custom GPTs, and Deep Research."
+        },
+        {
+          "fact": "Its edge",
+          "value": "The surrounding ecosystem, not just the raw model."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Features and hacks",
+          "rows": [
+            {
+              "syntax": "Custom Instructions",
+              "meaning": "Persistent behavior across chats.",
+              "example": "Split \"how to respond\" from \"who I am\"."
+            },
+            {
+              "syntax": "Projects",
+              "meaning": "Scoped memory and files.",
+              "example": "One project per client or domain."
+            },
+            {
+              "syntax": "GPTs",
+              "meaning": "Specialized workflows.",
+              "example": "Only build one when instructions repeat daily."
+            },
+            {
+              "syntax": "Deep Research",
+              "meaning": "Long, sourced reports.",
+              "example": "Start narrow and add sources iteratively."
+            },
+            {
+              "syntax": "Canvas",
+              "meaning": "Co-edit a doc or code.",
+              "example": "\"Edit the doc, do not rewrite from scratch.\""
+            },
+            {
+              "syntax": "Memory",
+              "meaning": "Cross-chat preferences.",
+              "example": "Toggle it off for sensitive work."
+            },
+            {
+              "syntax": "Voice mode",
+              "meaning": "Hands-free use.",
+              "example": "Good for brainstorming, not precise code."
+            },
+            {
+              "syntax": "Web browse",
+              "meaning": "Current events and live data.",
+              "example": "Verify citations manually."
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Projects over endless chats",
+          "body": "Use a Project instead of one endless chat so you can reset context without losing your files and instructions."
+        },
+        {
+          "title": "Rules, not essays",
+          "body": "Keep Custom Instructions to concrete rules. A short list of do and do-not beats a long paragraph about yourself."
+        },
+        {
+          "title": "Ask for structured output",
+          "body": "Request a table or JSON when the result feeds a downstream tool, so you can paste it straight in without cleanup."
+        },
+        {
+          "title": "Format first for research",
+          "body": "For Deep Research, give the final format up front, like a memo, a slide outline, or an FAQ, so the report lands usable."
+        },
+        {
+          "title": "Play to the ecosystem",
+          "body": "Do not duplicate another model's strength. Reach for ChatGPT when you want image generation, browsing, or Office file tools."
+        },
+        {
+          "title": "GPTs only when it repeats",
+          "body": "Build a custom GPT only when the same instructions come up daily. Otherwise a Project or a saved prompt is simpler."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Are ChatGPT Custom Instructions worth using?",
+          "answer": "Yes. They apply to every new chat, so you stop re-explaining your tone and format. Keep them to concrete rules rather than a long self-description."
+        },
+        {
+          "question": "When should I build a custom GPT instead of a Project?",
+          "answer": "Build a custom GPT only when the same instructions come up daily and you want a shareable, one-click workflow. For occasional work, a Project with files is simpler."
+        },
+        {
+          "question": "What is ChatGPT Deep Research best at?",
+          "answer": "It is best for long, sourced reports. Start narrow, add sources iteratively, and give it the final format up front, like a memo or an FAQ."
+        }
+      ]
+    },
+    {
+      "tool": "Claude",
+      "category": "AI text",
+      "title": "Claude Hacks and Power User Setup Guide",
+      "description": "Master Claude with Projects, Styles, and Artifacts for nuanced writing and long-document work.",
+      "url": "https://glunty.com/ai-tools/claude-hacks",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Maker",
+          "value": "Anthropic."
+        },
+        {
+          "fact": "Best for",
+          "value": "Nuanced writing and working across long documents."
+        },
+        {
+          "fact": "Power features",
+          "value": "Projects, Styles, and Artifacts."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Features and hacks",
+          "rows": [
+            {
+              "syntax": "Projects",
+              "meaning": "Knowledge and instructions in one place.",
+              "example": "Upload specs once and iterate in chat."
+            },
+            {
+              "syntax": "Styles",
+              "meaning": "Response tone and format.",
+              "example": "A \"technical editor\" style versus a \"brevity\" style."
+            },
+            {
+              "syntax": "Artifacts",
+              "meaning": "Side-panel outputs.",
+              "example": "Iterate the artifact, not the whole chat."
+            },
+            {
+              "syntax": "Long docs",
+              "meaning": "A large context window.",
+              "example": "Put key instructions at the top AND the bottom."
+            },
+            {
+              "syntax": "CLAUDE.md",
+              "meaning": "The Claude Code convention.",
+              "example": "Mirror it for project docs inside Projects."
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "A Style per output type",
+          "body": "Make a Style for each recurring output, like meeting notes, a spec format, or tweet drafts, so tone stays consistent."
+        },
+        {
+          "title": "Copy from the Artifact",
+          "body": "Use Artifacts for code and docs and copy from the side panel, not the chat markdown, to avoid formatting noise."
+        },
+        {
+          "title": "A Project per client",
+          "body": "Keep a separate Project for each client so their instructions and files never bleed into another engagement."
+        },
+        {
+          "title": "Ask for assumptions first",
+          "body": "Before a long code-generation task, ask Claude to list its assumptions so you can correct course before it commits."
+        },
+        {
+          "title": "Anchor long inputs",
+          "body": "On very long inputs, repeat the key instruction at both the top and the bottom so it is not lost in the middle."
+        },
+        {
+          "title": "Mirror CLAUDE.md",
+          "body": "Borrow the Claude Code CLAUDE.md convention for project docs inside Projects to give consistent, durable context."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What are Claude Styles for?",
+          "answer": "Styles set a reusable tone and format. Make one per output type, such as a technical editor voice or a brevity mode, and switch between them per task."
+        },
+        {
+          "question": "Should I use Projects or a single chat?",
+          "answer": "Use a Project when you have specs or files to reuse. Upload them once, then iterate in chat without re-pasting context each time."
+        },
+        {
+          "question": "Why repeat instructions in a long document?",
+          "answer": "Claude has a large context window, but the middle of a very long input can get less weight. Placing the key instruction at both the top and the bottom keeps it front of mind."
+        }
+      ]
+    },
+    {
+      "tool": "Runway",
+      "category": "AI video",
+      "title": "Runway Video Prompt Cheat Sheet",
+      "description": "Camera moves, Act-One, and Motion Brush prompts to control Runway Gen-4 AI video generations.",
+      "url": "https://glunty.com/ai-tools/runway-video-prompts",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Type",
+          "value": "A creative AI video tool in the Gen-4 class."
+        },
+        {
+          "fact": "Strengths",
+          "value": "Strong camera motion control and image-to-video."
+        },
+        {
+          "fact": "Act-One",
+          "value": "Transfers a performance from a driver video to a character."
+        },
+        {
+          "fact": "Pricing",
+          "value": "Free trial credits with paid Standard and Pro plans, verify current pricing."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Camera and motion",
+          "rows": [
+            {
+              "syntax": "Camera push in",
+              "meaning": "Dolly toward the subject.",
+              "example": "slow push in on the face"
+            },
+            {
+              "syntax": "Camera pull out",
+              "meaning": "Reveal the environment.",
+              "example": "pull out to a wide shot"
+            },
+            {
+              "syntax": "Pan left or right",
+              "meaning": "A horizontal sweep.",
+              "example": "gentle pan right across the city"
+            },
+            {
+              "syntax": "Tracking shot",
+              "meaning": "Follow the subject motion.",
+              "example": "tracking shot, subject walking"
+            },
+            {
+              "syntax": "Static camera",
+              "meaning": "No camera motion.",
+              "example": "for product shots"
+            },
+            {
+              "syntax": "Act-One",
+              "meaning": "Performance transfer from a driver video plus a character image."
+            },
+            {
+              "syntax": "Motion brush",
+              "meaning": "Region-specific motion.",
+              "example": "animate only the water"
+            },
+            {
+              "syntax": "Image-to-video",
+              "meaning": "Start from a single frame.",
+              "example": "best for a consistent first frame"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Start from a keyframe",
+          "body": "Start from a strong keyframe made in Midjourney or Ideogram. Image-to-video beats raw text-to-video for people."
+        },
+        {
+          "title": "One move per prompt",
+          "body": "Use one camera move per prompt. Stacking several moves confuses the model."
+        },
+        {
+          "title": "Short clips, iterate",
+          "body": "Make 5 second clips and iterate. Do not ask for 30 seconds in one generation."
+        },
+        {
+          "title": "Clean driver video",
+          "body": "Act-One needs a clean driver video with neutral, even lighting on the face."
+        },
+        {
+          "title": "Split the clauses",
+          "body": "On Gen-4, describe the subject action and the camera move in separate clauses."
+        },
+        {
+          "title": "Lock the first frame",
+          "body": "A consistent, high-quality first frame drives the whole clip, so refine it before you animate."
+        },
+        {
+          "title": "Draft then render",
+          "body": "Generate at draft settings while iterating, then render the final keeper at higher quality."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is Runway free to use?",
+          "answer": "Runway offers free trial credits, then paid Standard and Pro plans for more generations and features, verify current pricing."
+        },
+        {
+          "question": "Should I use text-to-video or image-to-video?",
+          "answer": "For people and consistent scenes, start from a strong still and use image-to-video, since it holds detail far better than raw text-to-video."
+        },
+        {
+          "question": "What is Act-One in Runway?",
+          "answer": "Act-One transfers a performance from a driver video onto a character image, so facial expression and timing carry over to your subject."
+        }
+      ]
+    },
+    {
+      "tool": "Perplexity",
+      "category": "AI research",
+      "title": "Perplexity Search Tips and Modes",
+      "description": "Focus modes, Collections, and Pro Search tips to get sourced answers from Perplexity AI search.",
+      "url": "https://glunty.com/ai-tools/perplexity-tips",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Type",
+          "value": "An AI search engine that answers with citations."
+        },
+        {
+          "fact": "Research tools",
+          "value": "Focus modes and Collections shape how you research."
+        },
+        {
+          "fact": "Pro Search",
+          "value": "Handles multi-step reasoning across sources."
+        },
+        {
+          "fact": "Pricing",
+          "value": "Free tier plus a paid Pro plan, verify current pricing."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Modes and features",
+          "rows": [
+            {
+              "syntax": "All",
+              "meaning": "General web search.",
+              "example": "the default daily driver"
+            },
+            {
+              "syntax": "Academic",
+              "meaning": "Papers and journals.",
+              "example": "pair with Consensus or Semantic Scholar"
+            },
+            {
+              "syntax": "Writing",
+              "meaning": "Draft assistance.",
+              "example": "still verify the citations"
+            },
+            {
+              "syntax": "Reddit",
+              "meaning": "Community pain points.",
+              "example": "gold for tool research"
+            },
+            {
+              "syntax": "Collections",
+              "meaning": "Project bibliographies.",
+              "example": "one collection per topic"
+            },
+            {
+              "syntax": "Pro Search",
+              "meaning": "Multi-step reasoning.",
+              "example": "use for comparative specs"
+            },
+            {
+              "syntax": "Attach files",
+              "meaning": "PDF and file analysis.",
+              "example": "great for primary sources"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Mine Reddit for gripes",
+          "body": "Use the Reddit focus to find what people actually dislike about a product."
+        },
+        {
+          "title": "Collections as reading lists",
+          "body": "Use Collections as permanent reading lists, then export them into NotebookLM."
+        },
+        {
+          "title": "Always verify citations",
+          "body": "Verify every citation, since hallucinated URLs do happen even with sources."
+        },
+        {
+          "title": "Perplexity vs ChatGPT",
+          "body": "Perplexity is for sourced answers and ChatGPT is for open-ended creation."
+        },
+        {
+          "title": "Ask one clear question",
+          "body": "A single, specific question returns tighter sources than a vague multi-part prompt."
+        },
+        {
+          "title": "Follow the thread",
+          "body": "Use follow-up questions to drill into a source rather than restating the whole query."
+        },
+        {
+          "title": "Open the sources",
+          "body": "Click through to the cited pages before you trust a claim in a report."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is Perplexity free?",
+          "answer": "Perplexity has a free tier for everyday searches plus a paid Pro plan with more Pro Search and file uploads, verify current pricing."
+        },
+        {
+          "question": "Are Perplexity answers accurate?",
+          "answer": "Answers come with citations, but hallucinated or wrong URLs still happen, so open the sources and verify each claim yourself."
+        },
+        {
+          "question": "What is Pro Search in Perplexity?",
+          "answer": "Pro Search runs multi-step reasoning across several sources, which suits comparative questions and deeper research over a quick lookup."
+        }
+      ]
+    },
+    {
+      "tool": "Imagine.art",
+      "category": "AI image",
+      "title": "Imagine.art Credit and Mode Tips",
+      "description": "Model picker, credit hacks, and suite workflow tips for Imagine.art image, video, and voice.",
+      "url": "https://glunty.com/ai-tools/imagine-art-tips",
+      "lastVerified": "2026-07-06",
+      "facts": [
+        {
+          "fact": "Type",
+          "value": "An all-in-one suite for image, video, and voice."
+        },
+        {
+          "fact": "Pitch",
+          "value": "Competes with stacking separate single-purpose tools."
+        },
+        {
+          "fact": "Credits",
+          "value": "Uses one shared credit pool across every mode."
+        },
+        {
+          "fact": "Pricing",
+          "value": "Free credits with paid subscription tiers, verify current pricing."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Modes and credit hacks",
+          "rows": [
+            {
+              "syntax": "Model picker",
+              "meaning": "Choose a photo, art, or video model.",
+              "example": "preview low-res before HD"
+            },
+            {
+              "syntax": "Text-to-image",
+              "meaning": "Set a specific aspect ratio and style.",
+              "example": "batch similar prompts together"
+            },
+            {
+              "syntax": "Video",
+              "meaning": "Short clips first.",
+              "example": "do not burn credits on a long first generation"
+            },
+            {
+              "syntax": "Voice",
+              "meaning": "Match the voice to the video mood.",
+              "example": "generate voice after the picture is locked"
+            },
+            {
+              "syntax": "Suite workflow",
+              "meaning": "Image then video then voice in one account.",
+              "example": "fewer export steps"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Match model to job",
+          "body": "Pick the model for the job. Do not use a video model for a still poster."
+        },
+        {
+          "title": "Preview, then HD",
+          "body": "Always preview first and use HD only for the finalists to control credit burn."
+        },
+        {
+          "title": "Know when to leave",
+          "body": "Leave the suite when it matters: Suno for music, Midjourney for stills, Kling for motion."
+        },
+        {
+          "title": "Why pick Imagine",
+          "body": "Imagine wins on convenience and one unified credit pool, which suits hobbyists."
+        },
+        {
+          "title": "Lock the still first",
+          "body": "Finalize the image before you spend credits generating video or voice around it."
+        },
+        {
+          "title": "Batch your prompts",
+          "body": "Queue similar prompts in one batch so you compare variations without re-typing."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is Imagine.art free?",
+          "answer": "Imagine.art gives free starter credits, then paid subscription tiers add more credits and higher-quality output, verify current pricing."
+        },
+        {
+          "question": "How do credits work in Imagine.art?",
+          "answer": "All modes draw from one shared credit pool, so preview in low-res and reserve HD and long video for the finalists to avoid burning credits."
+        },
+        {
+          "question": "Is Imagine.art better than separate tools?",
+          "answer": "It wins on convenience and a unified credit pool, but dedicated tools like Suno, Midjourney, or Kling still lead on music, stills, and motion."
+        }
+      ]
+    },
+    {
+      "tool": "Gemini",
+      "category": "AI text",
+      "title": "Gemini Tips and Prompt Cheat Sheet",
+      "description": "A searchable Gemini cheat sheet: Gems, Nano Banana image tiers, Deep Research, and grounding, plus hacks that save your Pro quota. Free.",
+      "url": "https://glunty.com/ai-tools/gemini-tips",
+      "lastVerified": "2026-07-07",
+      "facts": [
+        {
+          "fact": "What it is",
+          "value": "Google's AI assistant with Gems, image generation, and research tools, on web and mobile. Verify current features."
+        },
+        {
+          "fact": "Gems",
+          "value": "Reusable custom assistants: saved instructions plus optional Knowledge files."
+        },
+        {
+          "fact": "NotebookLM import",
+          "value": "Supported: pull a NotebookLM notebook in as Gem knowledge without re-uploading exports."
+        },
+        {
+          "fact": "Nano Banana tiers",
+          "value": "Image quality follows the model selector; Lite has no multi-reference, Flash or Pro and Pro do. Verify current features."
+        },
+        {
+          "fact": "Personal Intelligence",
+          "value": "US 18 plus on a personal account; uses named Google Photos face groups for character consistency. Verify current features."
+        },
+        {
+          "fact": "Gemini Live",
+          "value": "Voice mode that is not available inside Gems, per official help."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Gems (custom assistants)",
+          "rows": [
+            {
+              "syntax": "New Gem",
+              "meaning": "Create a reusable assistant with saved instructions you can rerun anytime.",
+              "example": "Customize, then Gems"
+            },
+            {
+              "syntax": "Instructions",
+              "meaning": "The persistent system prompt: role, tone, and a hard format rule.",
+              "example": "max 400 words, H2 sections"
+            },
+            {
+              "syntax": "Knowledge files",
+              "meaning": "Reference files the Gem always reads before answering.",
+              "example": "brand guide PDF plus 2 posts"
+            },
+            {
+              "syntax": "Import NotebookLM",
+              "meaning": "Pull a NotebookLM notebook in as Gem knowledge, no re-upload.",
+              "example": "tone-matched rewrites"
+            },
+            {
+              "syntax": "Disable citations",
+              "meaning": "Turn off knowledge citation clutter in Gem settings if it annoys you."
+            },
+            {
+              "syntax": "Gemini Live",
+              "meaning": "Voice mode that is not available inside a Gem, per official help."
+            }
+          ]
+        },
+        {
+          "name": "Image generation (Nano Banana)",
+          "rows": [
+            {
+              "syntax": "Flash-Lite",
+              "meaning": "Nano Banana 2 Lite: fast, but has no multi-reference.",
+              "example": "quick single-image drafts"
+            },
+            {
+              "syntax": "Flash / Pro",
+              "meaning": "Nano Banana 2: balanced, and supports multi-reference images.",
+              "example": "blend 2 reference images"
+            },
+            {
+              "syntax": "Redo with Pro",
+              "meaning": "Upgrade a generation to Nano Banana Pro for text and infographics; burns Pro quota.",
+              "example": "text-heavy poster finals"
+            },
+            {
+              "syntax": "draw / generate / create",
+              "meaning": "Open an image prompt with an action verb, then style, then detail.",
+              "example": "create a flat icon of a fox"
+            },
+            {
+              "syntax": "Multi-reference",
+              "meaning": "Feed several reference images to hold a subject; Flash or Pro only."
+            }
+          ]
+        },
+        {
+          "name": "Apps, Canvas, and grounding",
+          "rows": [
+            {
+              "syntax": "@ app mentions",
+              "meaning": "Pull a connected Google app into a prompt. Verify which apps are live.",
+              "example": "@YouTube summarize this"
+            },
+            {
+              "syntax": "Canvas",
+              "meaning": "An interactive side panel to draft and edit docs or code in place.",
+              "example": "iterate on a doc without re-prompting"
+            },
+            {
+              "syntax": "Grounding",
+              "meaning": "Answers backed by live Google Search results with source links. Verify current features."
+            },
+            {
+              "syntax": "Double-check",
+              "meaning": "Uses Search to validate claims and flag them; verify before you publish."
+            }
+          ]
+        },
+        {
+          "name": "Research and consistency",
+          "rows": [
+            {
+              "syntax": "Deep Research",
+              "meaning": "Agentic mode that plans, browses many sources, and writes a cited report. Verify current features.",
+              "example": "a multi-source brief"
+            },
+            {
+              "syntax": "Personal Intelligence",
+              "meaning": "US 18 plus, personal account; uses Google Photos for character consistency. Verify current features."
+            },
+            {
+              "syntax": "Named face groups",
+              "meaning": "Name people in Google Photos so the right face lands in generated images."
+            },
+            {
+              "syntax": "Veo video",
+              "meaning": "Text-to-video generation available on some plans. Verify current pricing and features."
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Build a Gem, stop repasting",
+          "body": "If you paste the same instructions every chat, save them as a Gem instead. Give it a role, a tone, and one hard format rule, then attach Knowledge files so it answers from your own references."
+        },
+        {
+          "title": "Match the image tier to the job",
+          "body": "The Nano Banana variant follows the model selector. Flash-Lite is fast but has no multi-reference; switch to Flash or Pro for Nano Banana 2 when you need to combine reference images."
+        },
+        {
+          "title": "Redo with Pro only for text",
+          "body": "Nano Banana Pro renders clean text and infographics but burns your Pro quota. Draft on Nano Banana 2 first and only Redo with Pro for the text-heavy final."
+        },
+        {
+          "title": "Ground it, then double-check",
+          "body": "For anything factual, turn on grounding so answers come with source links, then run double-check before you rely on a claim. Treat an ungrounded answer as a draft."
+        },
+        {
+          "title": "Import NotebookLM for tone",
+          "body": "You do not have to re-upload research. Import a NotebookLM notebook as Gem knowledge so the Gem rewrites in a voice grounded in your own sources."
+        },
+        {
+          "title": "Name your faces for consistency",
+          "body": "With Personal Intelligence on a personal US account, name the face groups in Google Photos so the same person lands in generated images. Verify current features, since availability changes."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is the text in my Gemini image garbled?",
+          "answer": "You are probably on the Lite variant, which is fast but weak on text. Switch the model selector to Flash or Pro for Nano Banana 2, then use Redo with Pro for a text-heavy final like a poster or infographic."
+        },
+        {
+          "question": "What is a Gem and when should I make one?",
+          "answer": "A Gem is a reusable custom assistant that saves your instructions and optional Knowledge files. Make one whenever you find yourself pasting the same role, tone, or reference material into a new chat every time."
+        },
+        {
+          "question": "Can I use Gemini Live inside a Gem?",
+          "answer": "No. Per Google's help docs, Gemini Live voice mode is not available inside Gems, so do not plan voice workflows there. Use Live in a normal chat instead."
+        },
+        {
+          "question": "How do I keep the same person across generated images?",
+          "answer": "Turn on Personal Intelligence on a personal account, then name the face groups in Google Photos so Gemini knows who to draw. Availability is US 18 plus and changes, so verify current features."
+        }
+      ]
+    },
+    {
+      "tool": "Udio",
+      "category": "AI music",
+      "title": "Udio AI Music Tips and Cheat Sheet",
+      "description": "Master Udio AI music: a cheat sheet for Styles, Style Blend, Sessions waveform editing, Voices, and the instrumental break fix. Free.",
+      "url": "https://glunty.com/ai-tools/udio-tips",
+      "lastVerified": "2026-07-07",
+      "facts": [
+        {
+          "fact": "Free tier",
+          "value": "A daily allotment of free generations plus monthly credits, with no waveform Sessions editing on free. Verify current pricing, it changes."
+        },
+        {
+          "fact": "Models",
+          "value": "Newer models add vocal clarity and longer generations; check the model picker for the current version. Verify current features."
+        },
+        {
+          "fact": "Styles",
+          "value": "Guide the sound with 1 to 2 audio references over about a 32 second window, at a default 80 percent strength."
+        },
+        {
+          "fact": "Sessions editing",
+          "value": "Replace or extend a roughly 10 to 30 second waveform slice with undo. Paid feature."
+        },
+        {
+          "fact": "Commercial rights",
+          "value": "Included on paid plans. Upload-derived songs cannot be published on Udio, only downloaded or shared elsewhere."
+        },
+        {
+          "fact": "Edit permissions",
+          "value": "Pro users can lock remix, extend, or style access per song from the song page. Verify current features."
+        }
+      ],
+      "sections": [
+        {
+          "name": "Styles and references",
+          "rows": [
+            {
+              "syntax": "Style reference",
+              "meaning": "Show do not tell: upload 1 to 2 audio references as the target sound instead of describing a genre.",
+              "example": "drop a 32 second clip of the vibe"
+            },
+            {
+              "syntax": "Style Strength 80%",
+              "meaning": "The default sweet spot. Lower it for more prompt freedom, raise it toward 100 only when the reference is perfect.",
+              "example": "start at 80, drop to 60 for freedom"
+            },
+            {
+              "syntax": "Style Blend 50/50",
+              "meaning": "Blend two references with an influence slider, default 50/50.",
+              "example": "choral and reggae at 50/50"
+            },
+            {
+              "syntax": "Remix",
+              "meaning": "Mirror the rhythmic and tonal core of a track while changing the sound.",
+              "example": "keep the groove, swap the palette"
+            }
+          ]
+        },
+        {
+          "name": "Lyrics and structure",
+          "rows": [
+            {
+              "syntax": "[Verse] [Chorus]",
+              "meaning": "Standard section tags shape the arrangement and dynamics.",
+              "example": "[Verse 1] then 4 to 8 lines"
+            },
+            {
+              "syntax": "[INSTRUMENTAL BREAK]",
+              "meaning": "Kill unwanted vocals when a style reference has singing but you want an instrumental. The \"Udiolish\" fix.",
+              "example": "put it in the lyrics box"
+            },
+            {
+              "syntax": "[Intro] [Outro]",
+              "meaning": "Opening and wind-down sections; the intro can be sparse.",
+              "example": "[Outro] often fades"
+            },
+            {
+              "syntax": "Manual vs auto",
+              "meaning": "Manual mode uses your exact lyrics; auto mode lets Udio write them.",
+              "example": "manual for precise words"
+            }
+          ]
+        },
+        {
+          "name": "Sessions editing (paid)",
+          "rows": [
+            {
+              "syntax": "Sessions Extend",
+              "meaning": "Add an intro, section, or outro directly on the waveform.",
+              "example": "trim the segment first"
+            },
+            {
+              "syntax": "Sessions Replace",
+              "meaning": "Redo a roughly 10 to 30 second slice instead of the whole song.",
+              "example": "edit the lyrics in the panel first"
+            },
+            {
+              "syntax": "R / E / space",
+              "meaning": "Keyboard shortcuts: replace, extend, and play. CMD-Z undoes a generation.",
+              "example": "space to audition a take"
+            },
+            {
+              "syntax": "Take 1 / Take 2",
+              "meaning": "Toggle between snapshots so a bad extend does not cost a fresh song.",
+              "example": "compare, then keep the winner"
+            }
+          ]
+        },
+        {
+          "name": "Voices and permissions",
+          "rows": [
+            {
+              "syntax": "Voice Control ON",
+              "meaning": "Pick a vocal from the library or from a prior Udio song for consistency.",
+              "example": "Create flow, Voice Control"
+            },
+            {
+              "syntax": "Save voice",
+              "meaning": "Use a voice in a native Udio song first, then save it. It cannot come from upload-derived songs.",
+              "example": "Saved tab on Create"
+            },
+            {
+              "syntax": "Voices Blend",
+              "meaning": "Combine two voice references with an influence slider.",
+              "example": "blend two singers"
+            },
+            {
+              "syntax": "Edit permissions",
+              "meaning": "Toggle remix, extend, or style access per song on Pro. Default allows all.",
+              "example": "song page, Edit permissions"
+            }
+          ]
+        }
+      ],
+      "tips": [
+        {
+          "title": "Show, do not tell, with Styles",
+          "body": "When you have a reference track, add it as a Style instead of describing the genre in words. Drag the roughly 32 second window to the strongest section of the track so Udio copies the part you actually want."
+        },
+        {
+          "title": "Start Style Strength at 80",
+          "body": "Eighty percent is the default sweet spot. Lower it when you want the text prompt to have more say, and only push toward 100 when the reference is exactly the sound you are after."
+        },
+        {
+          "title": "Kill vocal bleed with an instrumental break",
+          "body": "If your style reference has singing but you want an instrumental, put [INSTRUMENTAL BREAK] in the lyrics box and keep vocal words out of the style prompt. This is the \"Udiolish\" fix."
+        },
+        {
+          "title": "Edit in Sessions, do not reroll",
+          "body": "On a paid plan, open a near-miss in Sessions and Replace only the weak 10 to 30 second slice, with undo. That fixes a song without spending credits on a whole new generation."
+        },
+        {
+          "title": "Save a Voice for consistency",
+          "body": "Use a voice in a native Udio song first, then save it, so later sections and songs share the same singer. Voices cannot be pulled from upload-derived tracks."
+        },
+        {
+          "title": "Nudge the blend before going extreme",
+          "body": "On Style Blend or Voices Blend, move the influence slider only about 15 either side of 50/50 first. Extreme settings tend to sound like a muddy mashup."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How do I stop Udio from adding vocals to an instrumental?",
+          "answer": "Put [INSTRUMENTAL BREAK] in the lyrics box. This is the \"Udiolish\" fix for when a Style reference has singing but you want a clean instrumental. Keep vocal words out of the style prompt too."
+        },
+        {
+          "question": "What is the difference between Styles, Remix, and Extend?",
+          "answer": "Styles copies the broad sound color, meaning instrumentation, vocal tone, tempo, and structure, from 1 to 2 audio references. Remix mirrors the rhythmic and tonal core of a track. Extend continues a song with what comes next. Verify current features."
+        },
+        {
+          "question": "Can I edit just one part of a Udio song?",
+          "answer": "Yes, on a paid plan. Open the song in Sessions and use Replace on a roughly 10 to 30 second slice, or Extend to add an intro or outro, with undo so a bad take does not burn credits."
+        },
+        {
+          "question": "Is Udio free, and can I sell what I make?",
+          "answer": "Udio has a free tier with a daily allotment plus monthly credits, but commercial rights and Sessions editing are paid. Upload-derived songs cannot be published on Udio. Verify current pricing and features."
+        }
+      ]
+    }
+  ]
+}

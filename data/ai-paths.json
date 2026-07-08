@@ -1,0 +1,123 @@
+{
+  "source": "https://glunty.com",
+  "count": 4,
+  "paths": [
+    {
+      "title": "Make an AI music video: the tool pipeline",
+      "description": "A step-by-step pipeline to make a short AI music video: write a hook, generate keyframes, animate them, and add voice, using free-tier tools.",
+      "url": "https://glunty.com/ai-tools/paths/make-a-music-video",
+      "outcome": "A short, shareable music-video preview: a hook, matching keyframes, and a few animated shots.",
+      "steps": [
+        {
+          "tool": "Suno: write the hook",
+          "action": "In Custom mode, write a 30 second hook with the BPM locked, and extend it only if the hook is a keeper. This anchors the mood and tempo for the visuals.",
+          "url": "https://glunty.com/ai-tools/suno-tips"
+        },
+        {
+          "tool": "Midjourney or Ideogram: keyframes",
+          "action": "Generate a character sheet, then 3 keyframes that match the song's mood. If a shot needs readable on-image text, use Ideogram instead.",
+          "url": "https://glunty.com/ai-tools/midjourney-cheatsheet"
+        },
+        {
+          "tool": "Kling: animate the shots",
+          "action": "Turn each keyframe into motion with a storyboard, using an @element from a short face clip so the character stays consistent across shots.",
+          "url": "https://glunty.com/ai-tools/kling-ai-prompts"
+        },
+        {
+          "tool": "ElevenLabs: voice and dialogue",
+          "action": "Generate any spoken lines or narration, using bracketed delivery cues rather than SSML breaks for natural emphasis.",
+          "url": "https://glunty.com/ai-tools/elevenlabs-tips"
+        },
+        {
+          "tool": "Beautify + assemble",
+          "action": "Frame a clean thumbnail in Beautify a Screenshot, then cut the shots together in a free editor like CapCut or DaVinci.",
+          "url": "https://glunty.com/beautify-screenshot"
+        }
+      ]
+    },
+    {
+      "title": "Make an AI product poster with readable text",
+      "description": "A step-by-step path to an AI product poster with text that actually reads: draft in Ideogram, fix the letters in the editor, and polish the frame.",
+      "url": "https://glunty.com/ai-tools/paths/product-poster",
+      "outcome": "A product poster with a clean layout and a headline that reads correctly.",
+      "steps": [
+        {
+          "tool": "Ideogram: draft with the text",
+          "action": "Put the short headline in quotes, place it early in the prompt, and turn Magic Prompt off so the words are not rewritten.",
+          "url": "https://glunty.com/ai-tools/ideogram-tips"
+        },
+        {
+          "tool": "Ideogram editor: fix the letters",
+          "action": "If a letter is wrong, paint over the typo in the editor and remix at about 90 strength. Fix the text before you touch the scene.",
+          "url": "https://glunty.com/ai-tools/ideogram-tips"
+        },
+        {
+          "tool": "Leonardo: prop and character consistency",
+          "action": "Use Image Guidance to keep a product or character consistent across variations without disturbing the text.",
+          "url": "https://glunty.com/ai-tools/leonardo-ai-tips"
+        },
+        {
+          "tool": "Beautify + Compress: finish",
+          "action": "Frame the poster in Beautify a Screenshot for a clean presentation, then shrink it with Compress Image so it loads fast when you post it.",
+          "url": "https://glunty.com/beautify-screenshot"
+        }
+      ]
+    },
+    {
+      "title": "Turn AI research into a publishable brief",
+      "description": "A step-by-step AI workflow to go from scattered sources to a cited, tone-matched brief using Perplexity, NotebookLM, Claude, and Gemini.",
+      "url": "https://glunty.com/ai-tools/paths/research-brief",
+      "outcome": "A short, cited research brief grounded in your own sources and written in your voice.",
+      "steps": [
+        {
+          "tool": "Perplexity: find real sources",
+          "action": "Gather pain points and sources, and pull URLs from the sources list rather than the prose answer, since prose citations can be wrong.",
+          "url": "https://glunty.com/ai-tools/perplexity-tips"
+        },
+        {
+          "tool": "NotebookLM: ground the synthesis",
+          "action": "Upload the PDFs and pages you gathered, then use a Critique or Debate overview and a custom prompt so the summary is grounded in those documents.",
+          "url": "https://glunty.com/ai-tools/notebooklm-tips"
+        },
+        {
+          "tool": "Claude: draft the brief",
+          "action": "Save the NotebookLM export and your notes into a Project, then draft the brief. Remember context is not shared between chats unless you upload it.",
+          "url": "https://glunty.com/ai-tools/claude-hacks"
+        },
+        {
+          "tool": "Gemini: tone-match the rewrite",
+          "action": "Import the NotebookLM notebook as a Gem knowledge source and rewrite the brief in your house voice without re-uploading everything.",
+          "url": "https://glunty.com/ai-tools/gemini-tips"
+        }
+      ]
+    },
+    {
+      "title": "Ship a dev feature with Cursor",
+      "description": "A step-by-step path to ship a feature with Cursor: set conventions, scope rules to files, and verify the AI output with quick glunty utilities.",
+      "url": "https://glunty.com/ai-tools/paths/dev-feature",
+      "outcome": "A small feature shipped with Cursor that follows your conventions and passes a quick review.",
+      "steps": [
+        {
+          "tool": "Cursor: set the conventions",
+          "action": "Add an AGENTS.md in the repo root describing your stack, conventions, and do-not-touch areas so the agent starts with context.",
+          "url": "https://glunty.com/ai-tools/cursor-tips"
+        },
+        {
+          "tool": "Scope rules to files",
+          "action": "Put file-scoped rules in .cursor/rules/*.mdc with a globs field. A plain .md in the rules folder is ignored, so use .mdc.",
+          "url": "https://glunty.com/ai-tools/cursor-tips"
+        },
+        {
+          "tool": "Set tone and precedence",
+          "action": "Use User Rules for tone, but note they do not apply to Cmd+K inline edits. Team Rules override when enforced: Team, then Project, then User.",
+          "url": "https://glunty.com/ai-tools/cursor-tips"
+        },
+        {
+          "tool": "Verify the output",
+          "action": "Before you commit, run anything you do not fully understand through Code Explainer, and check tricky patterns with the Regex Tester.",
+          "url": "https://glunty.com/code-explainer"
+        }
+      ]
+    }
+  ]
+}

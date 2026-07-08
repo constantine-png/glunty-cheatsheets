@@ -1,0 +1,26 @@
+{
+  "name": "glunty-cheatsheets",
+  "version": "0.1.0",
+  "description": "Open data behind glunty.com: 177 free browser tools, 15 AI tool cheat sheets, and copy-paste prompt packs, as JSON.",
+  "homepage": "https://glunty.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/constantine-png/glunty-cheatsheets.git"
+  },
+  "keywords": [
+    "cheatsheet",
+    "cheat-sheet",
+    "developer-tools",
+    "ai-tools",
+    "suno",
+    "midjourney",
+    "chatgpt",
+    "prompts",
+    "dataset",
+    "glunty"
+  ],
+  "license": "MIT",
+  "files": [
+    "data"
+  ]
+}
